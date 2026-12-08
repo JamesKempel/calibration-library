@@ -77,4 +77,4 @@ an external pose sensor (camera + fiducial, laser tracker, motion capture) publi
 ## Interested?
 
 If you'd like to evaluate this on real hardware, or want access to the library under an NDA/eval agreement, reach out
-<!-- add your preferred contact (email, GitHub profile, etc.) here before publishing -->.
+at [kempel.j@northeastern.edu](mailto:kempel.j@northeastern.edu).
