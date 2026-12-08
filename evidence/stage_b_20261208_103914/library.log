@@ -1,0 +1,299 @@
+[gcal 16:42:08] library src state: {'sha256': '30010064efc20725', 'newest_mtime': '2026-11-26 04:00:58'}
+[gcal 16:42:08] Orchestrator.setup()
+[gcal 16:42:08] driver type PosVelo, arm controllers ['scaled_joint_trajectory_controller'], safe stop deactivates ['scaled_joint_trajectory_controller'], activates []
+[gcal 16:42:08] babble at velocity fraction 0.1, sensor declared /camera/marker_pose
+[gcal 16:42:12] survey selected:
+/camera/marker_pose [geometry_msgs/msg/PoseStamped, Vision] -> reliable, with warnings
+  samples=146 rate=48.8Hz frame='camera_color_optical_frame' mount=Cell position_noise=0.2210mm resolvable_error=0.6630mm
+  ! position noise (0.2210mm, 1 sigma) resolves 0.663mm of error, not the 0.500mm target. corrections smaller than that can't be detected
+  * 'camera_color_optical_frame' isn't connected to the robot's TF tree (camera_color_optical_frame), treated as fixed in the cell. if the sensor is mounted on the robot, publish its mount transform (static_transform_publisher) so it's measured as eye-in-hand
+[gcal 16:42:12]   measurement_type=FullPose mount=Cell position_noise=2.210e-04m orientation_noise=0.0017383363093621115
+[gcal 16:42:15]   measure pose 0 split=DRIFT_REFERENCE usable n=30 sigma=0.212mm q_drift=0.0e+00
+[gcal 16:42:15] move_to [0.1957, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:42:16]   move done in 1.1s, goal error 8.38e-06rad
+[gcal 16:42:17]   measure pose 1 split=PHASE0 usable n=30 sigma=0.221mm q_drift=0.0e+00
+[gcal 16:42:17] move_to [0.2478, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:42:18]   move done in 0.8s, goal error 2.88e-05rad
+[gcal 16:42:20]   measure pose 2 split=PHASE0 usable n=30 sigma=0.240mm q_drift=0.0e+00
+[gcal 16:42:20] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:42:21]   move done in 0.8s, goal error 2.85e-05rad
+[gcal 16:42:22]   measure pose 3 split=PHASE0 usable n=30 sigma=0.243mm q_drift=0.0e+00
+[gcal 16:42:22] move_to [0.3522, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:42:23]   move done in 0.8s, goal error 2.84e-05rad
+[gcal 16:42:25]   measure pose 4 split=PHASE0 usable n=30 sigma=0.191mm q_drift=0.0e+00
+[gcal 16:42:25] move_to [0.4043, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:42:25]   move done in 0.8s, goal error 2.86e-05rad
+[gcal 16:42:27]   measure pose 5 split=PHASE0 usable n=30 sigma=0.253mm q_drift=0.0e+00
+[gcal 16:42:27] move_to [0.3, -1.3043, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:42:28]   move done in 1.1s, goal error 4.77e-06rad
+[gcal 16:42:30]   measure pose 6 split=PHASE0 usable n=30 sigma=0.222mm q_drift=0.0e+00
+[gcal 16:42:30] move_to [0.3, -1.2522, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:42:31]   move done in 0.8s, goal error 2.86e-05rad
+[gcal 16:42:32]   measure pose 7 split=PHASE0 usable n=30 sigma=0.222mm q_drift=0.0e+00
+[gcal 16:42:32] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:42:33]   move done in 0.8s, goal error 2.92e-05rad
+[gcal 16:42:35]   measure pose 8 split=PHASE0 usable n=30 sigma=0.269mm q_drift=0.0e+00
+[gcal 16:42:35] move_to [0.3, -1.1478, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:42:36]   move done in 0.8s, goal error 2.89e-05rad
+[gcal 16:42:37]   measure pose 9 split=PHASE0 usable n=30 sigma=0.289mm q_drift=0.0e+00
+[gcal 16:42:37] move_to [0.3, -1.0957, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:42:38]   move done in 0.8s, goal error 2.91e-05rad
+[gcal 16:42:40]   measure pose 10 split=PHASE0 usable n=30 sigma=0.174mm q_drift=0.0e+00
+[gcal 16:42:40] move_to [0.3, -1.2, 0.9957, -0.8, 1.4, 0.5]
+[gcal 16:42:41]   move done in 1.1s, goal error 3.68e-06rad
+[gcal 16:42:42]   measure pose 11 split=PHASE0 usable n=30 sigma=0.224mm q_drift=0.0e+00
+[gcal 16:42:42] move_to [0.3, -1.2, 1.0478, -0.8, 1.4, 0.5]
+[gcal 16:42:43]   move done in 0.8s, goal error 2.87e-05rad
+[gcal 16:42:45]   measure pose 12 split=PHASE0 usable n=30 sigma=0.232mm q_drift=0.0e+00
+[gcal 16:42:45] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:42:46]   move done in 0.8s, goal error 2.84e-05rad
+[gcal 16:42:47]   measure pose 13 split=PHASE0 usable n=30 sigma=0.349mm q_drift=0.0e+00
+[gcal 16:42:47] move_to [0.3, -1.2, 1.1522, -0.8, 1.4, 0.5]
+[gcal 16:42:48]   move done in 0.8s, goal error 2.92e-05rad
+[gcal 16:42:50]   measure pose 14 split=PHASE0 usable n=30 sigma=0.258mm q_drift=0.0e+00
+[gcal 16:42:50] move_to [0.3, -1.2, 1.2043, -0.8, 1.4, 0.5]
+[gcal 16:42:50]   move done in 0.8s, goal error 2.86e-05rad
+[gcal 16:42:52]   measure pose 15 split=PHASE0 usable n=30 sigma=0.270mm q_drift=0.0e+00
+[gcal 16:42:52] move_to [0.3, -1.2, 1.1, -0.9505, 1.4, 0.5]
+[gcal 16:42:53]   move done in 1.4s, goal error 1.84e-05rad
+[gcal 16:42:55]   measure pose 16 split=PHASE0 usable n=30 sigma=0.315mm q_drift=0.0e+00
+[gcal 16:42:55] move_to [0.3, -1.2, 1.1, -0.8753, 1.4, 0.5]
+[gcal 16:42:56]   move done in 1.0s, goal error 2.40e-05rad
+[gcal 16:42:58]   measure pose 17 split=PHASE0 usable n=30 sigma=0.255mm q_drift=0.0e+00
+[gcal 16:42:58] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:42:59]   move done in 1.0s, goal error 2.41e-05rad
+[gcal 16:43:00]   measure pose 18 split=PHASE0 usable n=30 sigma=0.251mm q_drift=0.0e+00
+[gcal 16:43:00] move_to [0.3, -1.2, 1.1, -0.7247, 1.4, 0.5]
+[gcal 16:43:01]   move done in 1.0s, goal error 2.40e-05rad
+[gcal 16:43:03]   measure pose 19 split=PHASE0 usable n=30 sigma=0.375mm q_drift=0.0e+00
+[gcal 16:43:03] move_to [0.3, -1.2, 1.1, -0.6495, 1.4, 0.5]
+[gcal 16:43:04]   move done in 1.0s, goal error 2.29e-05rad
+[gcal 16:43:05]   measure pose 20 split=PHASE0 usable n=30 sigma=0.267mm q_drift=0.0e+00
+[gcal 16:43:05] move_to [0.3, -1.2, 1.1, -0.8, 1.1852, 0.5]
+[gcal 16:43:07]   move done in 1.6s, goal error 1.56e-05rad
+[gcal 16:43:09]   measure pose 21 split=PHASE0 usable n=30 sigma=0.250mm q_drift=0.0e+00
+[gcal 16:43:09] move_to [0.3, -1.2, 1.1, -0.8, 1.2926, 0.5]
+[gcal 16:43:10]   move done in 1.2s, goal error 1.85e-05rad
+[gcal 16:43:11]   measure pose 22 split=PHASE0 usable n=30 sigma=0.167mm q_drift=0.0e+00
+[gcal 16:43:11] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:43:12]   move done in 1.2s, goal error 1.96e-05rad
+[gcal 16:43:14]   measure pose 23 split=PHASE0 usable n=30 sigma=0.251mm q_drift=0.0e+00
+[gcal 16:43:14] move_to [0.3, -1.2, 1.1, -0.8, 1.5074, 0.5]
+[gcal 16:43:15]   move done in 1.2s, goal error 1.83e-05rad
+[gcal 16:43:17]   measure pose 24 split=PHASE0 usable n=30 sigma=0.256mm q_drift=0.0e+00
+[gcal 16:43:17] move_to [0.3, -1.2, 1.1, -0.8, 1.6148, 0.5]
+[gcal 16:43:18]   move done in 1.2s, goal error 1.95e-05rad
+[gcal 16:43:20]   measure pose 25 split=PHASE0 usable n=30 sigma=0.253mm q_drift=0.0e+00
+[gcal 16:43:20] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.2382]
+[gcal 16:43:21]   move done in 1.8s, goal error 1.29e-05rad
+[gcal 16:43:23]   measure pose 26 split=PHASE0 usable n=30 sigma=0.271mm q_drift=0.0e+00
+[gcal 16:43:23] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.3691]
+[gcal 16:43:24]   move done in 1.3s, goal error 1.94e-05rad
+[gcal 16:43:26]   measure pose 27 split=PHASE0 usable n=30 sigma=0.218mm q_drift=0.0e+00
+[gcal 16:43:26] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:43:27]   move done in 1.3s, goal error 1.93e-05rad
+[gcal 16:43:29]   measure pose 28 split=PHASE0 usable n=30 sigma=0.260mm q_drift=0.0e+00
+[gcal 16:43:29] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.6309]
+[gcal 16:43:30]   move done in 1.3s, goal error 1.94e-05rad
+[gcal 16:43:32]   measure pose 29 split=PHASE0 usable n=30 sigma=0.341mm q_drift=0.0e+00
+[gcal 16:43:32] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.7618]
+[gcal 16:43:33]   move done in 1.3s, goal error 1.99e-05rad
+[gcal 16:43:35]   measure pose 30 split=PHASE0 usable n=30 sigma=0.343mm q_drift=0.0e+00
+[gcal 16:43:35] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:43:36]   move done in 1.8s, goal error 1.25e-05rad
+[gcal 16:43:36] move_to [0.2918, -1.1607, 1.0431, -0.7835, 1.3949, 0.5065]
+[gcal 16:43:37]   move done in 0.9s, goal error 2.57e-05rad
+[gcal 16:43:39]   measure pose 31 split=BOOTSTRAP usable n=30 sigma=0.258mm q_drift=0.0e+00
+[gcal 16:43:39] move_to [0.3087, -1.2381, 1.1535, -0.8142, 1.4054, 0.4931]
+[gcal 16:43:40]   move done in 1.2s, goal error 2.10e-05rad
+[gcal 16:43:42]   measure pose 32 split=BOOTSTRAP usable n=30 sigma=0.237mm q_drift=0.0e+00
+[gcal 16:43:42] move_to [0.327, -1.1791, 1.0692, -0.7867, 1.4168, 0.4786]
+[gcal 16:43:43]   move done in 1.0s, goal error 2.16e-05rad
+[gcal 16:43:44]   measure pose 33 split=BOOTSTRAP usable n=30 sigma=0.270mm q_drift=0.0e+00
+[gcal 16:43:44] move_to [0.2725, -1.2197, 1.1287, -0.8129, 1.3829, 0.522]
+[gcal 16:43:45]   move done in 0.9s, goal error 2.69e-05rad
+[gcal 16:43:47]   measure pose 34 split=BOOTSTRAP usable n=30 sigma=0.196mm q_drift=0.0e+00
+[gcal 16:43:47] move_to [0.3, -1.1946, 1.0464, -0.7518, 1.4, 0.5]
+[gcal 16:43:48]   move done in 1.0s, goal error 2.36e-05rad
+[gcal 16:43:49]   measure pose 35 split=BOOTSTRAP usable n=30 sigma=0.190mm q_drift=0.0e+00
+[gcal 16:43:49] move_to [0.3, -1.2033, 1.1503, -0.847, 1.4, 0.5]
+[gcal 16:43:50]   move done in 1.1s, goal error 8.52e-06rad
+[gcal 16:43:52]   measure pose 36 split=BOOTSTRAP usable n=30 sigma=0.189mm q_drift=0.0e+00
+[gcal 16:43:52] move_to [0.2842, -1.1879, 1.0065, -0.4822, 1.2678, 0.4551]
+[gcal 16:43:54]   move done in 2.1s, goal error 9.09e-06rad
+[gcal 16:43:56]   measure pose 37 split=BOOTSTRAP usable n=30 sigma=0.226mm q_drift=0.0e+00
+[gcal 16:43:56] move_to [0.3166, -1.1878, 1.1529, -1.0938, 1.536, 0.5095]
+[gcal 16:43:59]   move done in 3.2s, goal error 6.13e-06rad
+[gcal 16:44:01]   measure pose 38 split=BOOTSTRAP usable n=30 sigma=0.271mm q_drift=0.0e+00
+[gcal 16:44:01] move_to [0.2715, -1.1978, 1.1276, -0.9754, 1.1579, 0.565]
+[gcal 16:44:03]   move done in 2.1s, goal error 9.50e-06rad
+[gcal 16:44:04]   measure pose 39 split=BOOTSTRAP usable n=30 sigma=0.269mm q_drift=0.0e+00
+[gcal 16:44:04] move_to [0.3308, -1.1902, 1.0502, -0.6369, 1.6525, 0.4714]
+[gcal 16:44:07]   move done in 2.6s, goal error 9.14e-06rad
+[gcal 16:44:09]   measure pose 40 split=BOOTSTRAP usable n=30 sigma=0.225mm q_drift=0.0e+00
+[gcal 16:44:09] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.7618]
+[gcal 16:44:10]   move done in 1.9s, goal error 1.31e-05rad
+[gcal 16:44:12]   measure pose 41 split=BOOTSTRAP usable n=30 sigma=0.213mm q_drift=0.0e+00
+[gcal 16:44:12] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.2382]
+[gcal 16:44:15]   move done in 2.7s, goal error 8.18e-06rad
+[gcal 16:44:16]   measure pose 42 split=BOOTSTRAP usable n=30 sigma=0.259mm q_drift=0.0e+00
+[gcal 16:44:16] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:44:18]   move done in 1.8s, goal error 1.30e-05rad
+[gcal 16:44:45] move_to [0.4745, -1.0982, 2.1602, -2.0661, 1.3546, 0.169]
+[gcal 16:44:52]   move done in 7.6s, goal error 6.83e-07rad
+[gcal 16:44:54]   measure pose 43 split=VALIDATION usable n=30 sigma=0.695mm q_drift=0.0e+00
+[gcal 16:44:54] move_to [0.7925, -0.641, 1.4676, -3.0188, 3.1019, 0.8137]
+[gcal 16:45:03]   move done in 9.0s, goal error 7.19e-07rad
+[gcal 16:45:04]   measure pose 44 split=IDENTIFICATION usable n=30 sigma=0.414mm q_drift=0.0e+00
+[gcal 16:45:04] move_to [1.4422, -0.4997, -0.7155, 0.1086, 3.0886, 0.5269]
+[gcal 16:45:20]   move done in 16.0s, goal error 3.67e-07rad
+[gcal 16:45:22]   measure pose 45 split=VALIDATION usable n=30 sigma=0.537mm q_drift=0.0e+00
+[gcal 16:45:22] move_to [1.0315, -0.0819, -1.8762, 0.0521, 2.6542, 1.0506]
+[gcal 16:45:30]   move done in 8.4s, goal error 8.22e-07rad
+[gcal 16:45:32]   measure pose 46 split=IDENTIFICATION usable n=30 sigma=0.507mm q_drift=0.0e+00
+[gcal 16:45:32] move_to [3.0198, -1.4641, -0.7294, -0.3997, 2.8421, 2.4873]
+[gcal 16:45:50]   move done in 17.9s, goal error 5.08e-07rad
+[gcal 16:45:52]   measure pose 47 split=IDENTIFICATION usable n=30 sigma=0.645mm q_drift=0.0e+00
+[gcal 16:45:52] move_to [-0.9506, -1.6922, -0.213, -2.3476, -0.2059, 2.1216]
+[gcal 16:46:27]   move done in 35.6s, goal error 3.76e-07rad
+[gcal 16:46:29]   measure pose 48 split=IDENTIFICATION usable n=30 sigma=0.645mm q_drift=0.0e+00
+[gcal 16:46:29] move_to [-1.5585, -0.7949, -2.1977, -0.9264, 0.1297, 2.8735]
+[gcal 16:46:43]   move done in 14.3s, goal error 3.22e-07rad
+[gcal 16:46:45]   measure pose 49 split=IDENTIFICATION usable n=30 sigma=0.594mm q_drift=0.0e+00
+[gcal 16:46:45] move_to [-0.0198, -0.3832, -1.2146, -1.4249, -0.9155, 0.3205]
+[gcal 16:46:58]   move done in 13.8s, goal error 3.41e-07rad
+[gcal 16:47:00]   measure pose 50 split=VALIDATION usable n=30 sigma=0.316mm q_drift=0.0e+00
+[gcal 16:47:00] move_to [-0.7031, -0.6605, -1.0763, -2.1786, -0.9924, -0.8346]
+[gcal 16:47:06]   move done in 6.2s, goal error 1.10e-06rad
+[gcal 16:47:08]   measure pose 51 split=VALIDATION usable n=30 sigma=0.687mm q_drift=0.0e+00
+[gcal 16:47:08] move_to [-1.5583, -2.1795, -0.6376, -2.3501, -0.9451, -2.3475]
+[gcal 16:47:21]   move done in 13.6s, goal error 3.21e-07rad
+[gcal 16:47:23]   measure pose 52 split=IDENTIFICATION usable n=30 sigma=0.511mm q_drift=0.0e+00
+[gcal 16:47:23] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:47:40]   move done in 16.7s, goal error 2.48e-07rad
+[gcal 16:47:41]   measure pose 53 split=DRIFT_REFERENCE usable n=30 sigma=0.253mm q_drift=0.0e+00
+[gcal 16:47:41] move_to [-1.4351, -2.6988, 0.4501, 1.2386, -0.2075, 0.8507]
+[gcal 16:47:57]   move done in 15.6s, goal error 3.69e-07rad
+[gcal 16:47:59]   measure pose 54 split=VALIDATION usable n=30 sigma=0.657mm q_drift=0.0e+00
+[gcal 16:47:59] move_to [-1.859, -3.1247, -0.0127, 0.0366, -0.5722, 1.0922]
+[gcal 16:48:05]   move done in 6.2s, goal error 5.94e-07rad
+[gcal 16:48:06]   measure pose 55 split=IDENTIFICATION usable n=30 sigma=0.448mm q_drift=0.0e+00
+[gcal 16:48:06] move_to [-2.2755, -2.8886, 2.1446, 1.9538, -1.5523, 0.0694]
+[gcal 16:48:06]   move FAILED after 0.0s: WorkspaceError: forearm_link_0 collides with wrist_3_link_0 (self collision)
+[gcal 16:48:06] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:48:26]   move done in 19.4s, goal error 1.36e-07rad
+[gcal 16:48:26] move_to [-2.2755, -2.8886, 2.1446, 1.9538, -1.5523, 0.0694]
+[gcal 16:48:49]   move done in 23.1s, goal error 4.71e-07rad
+[gcal 16:48:50]   measure pose 56 split=IDENTIFICATION usable n=30 sigma=0.547mm q_drift=0.0e+00
+[gcal 16:48:50] move_to [-2.2655, -2.8898, 0.5727, 3.064, -0.5671, -1.0865]
+[gcal 16:49:02]   move done in 11.3s, goal error 6.19e-07rad
+[gcal 16:49:03]   measure pose 57 split=IDENTIFICATION usable n=30 sigma=0.224mm q_drift=0.0e+00
+[gcal 16:49:03] move_to [-1.727, -2.9541, 0.5997, 2.254, -0.2465, -2.9409]
+[gcal 16:49:13]   move done in 9.5s, goal error 8.07e-07rad
+[gcal 16:49:14]   measure pose 58 split=IDENTIFICATION usable n=30 sigma=0.415mm q_drift=0.0e+00
+[gcal 16:49:14] move_to [-1.8564, -3.139, 0.2701, 1.2386, 0.7004, -2.4102]
+[gcal 16:49:20]   move done in 5.2s, goal error 1.47e-06rad
+[gcal 16:49:21]   measure pose 59 split=IDENTIFICATION usable n=30 sigma=0.525mm q_drift=0.0e+00
+[gcal 16:49:21] move_to [-1.5115, -1.9517, -0.3147, 1.404, 0.5581, -1.8397]
+[gcal 16:49:32]   move done in 10.7s, goal error 3.52e-07rad
+[gcal 16:49:34]   measure pose 60 split=VALIDATION usable n=30 sigma=0.405mm q_drift=0.0e+00
+[gcal 16:49:34] move_to [-1.0296, -2.0465, 0.6293, 0.4766, 0.3116, -2.7739]
+[gcal 16:49:40]   move done in 6.8s, goal error 5.65e-07rad
+[gcal 16:49:42]   measure pose 61 split=VALIDATION usable n=30 sigma=0.534mm q_drift=0.0e+00
+[gcal 16:49:42] move_to [-0.6648, -0.6576, 0.6197, 1.0596, -0.8908, -2.8464]
+[gcal 16:49:54]   move done in 12.5s, goal error 3.77e-07rad
+[gcal 16:49:56]   measure pose 62 split=VALIDATION usable n=30 sigma=0.400mm q_drift=0.0e+00
+[gcal 16:49:56] move_to [-0.505, -0.1296, -0.085, 1.0437, -1.2308, -0.3581]
+[gcal 16:50:09]   move done in 12.8s, goal error 5.72e-07rad
+[gcal 16:50:10]   measure pose 63 split=IDENTIFICATION usable n=30 sigma=0.477mm q_drift=0.0e+00
+[gcal 16:50:10] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:50:24]   move done in 13.5s, goal error 2.96e-07rad
+[gcal 16:50:26]   measure pose 64 split=DRIFT_REFERENCE usable n=30 sigma=0.287mm q_drift=0.0e+00
+[gcal 16:50:26] move_to [-1.1824, -2.6414, 1.9305, -1.8003, 0.1292, -2.1275]
+[gcal 16:50:39]   move done in 13.5s, goal error 4.34e-07rad
+[gcal 16:50:41]   measure pose 65 split=IDENTIFICATION usable n=30 sigma=0.534mm q_drift=0.0e+00
+[gcal 16:50:41] move_to [-0.3328, -2.0885, 2.3636, -3.1302, -1.5634, 0.3142]
+[gcal 16:50:53]   move done in 12.5s, goal error 3.84e-07rad
+[gcal 16:50:55]   measure pose 66 split=IDENTIFICATION usable n=30 sigma=0.501mm q_drift=0.0e+00
+[gcal 16:50:55] move_to [1.1164, -1.1828, -0.247, -2.7433, -2.9153, 2.7881]
+[gcal 16:51:14]   move done in 18.7s, goal error 2.41e-07rad
+[gcal 16:51:15]   measure pose 67 split=IDENTIFICATION usable n=30 sigma=0.616mm q_drift=0.0e+00
+[gcal 16:51:15] move_to [1.196, 0.0385, -1.2273, -2.2499, -2.1064, 0.7251]
+[gcal 16:51:26]   move done in 11.0s, goal error 2.78e-07rad
+[gcal 16:51:28]   measure pose 68 split=IDENTIFICATION usable n=30 sigma=0.618mm q_drift=0.0e+00
+[gcal 16:51:28] move_to [2.937, -2.3659, -1.4286, -1.4517, -2.951, -1.7035]
+[gcal 16:51:49]   move done in 21.6s, goal error 4.99e-07rad
+[gcal 16:51:51]   measure pose 69 split=IDENTIFICATION usable n=30 sigma=0.667mm q_drift=0.0e+00
+[gcal 16:51:51] move_to [2.6158, -2.234, 0.4122, -0.3429, -2.5467, -3.0713]
+[gcal 16:52:04]   move done in 13.2s, goal error 4.37e-07rad
+[gcal 16:52:06]   measure pose 70 split=IDENTIFICATION usable n=30 sigma=0.820mm q_drift=0.0e+00
+[gcal 16:52:06] move_to [2.6811, -3.0299, 1.0162, -0.1286, -2.8986, -2.7153]
+[gcal 16:52:13]   move done in 7.2s, goal error 9.42e-07rad
+[gcal 16:52:15]   measure pose 71 split=IDENTIFICATION usable n=30 sigma=0.514mm q_drift=0.0e+00
+[gcal 16:52:15] move_to [2.4697, -2.5947, 0.9042, 2.7346, -2.4627, -0.7208]
+[gcal 16:52:15]   move FAILED after 0.0s: WorkspaceError: forearm_link_0 collides with wrist_3_link_0 (self collision)
+[gcal 16:52:15] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:52:37]   move done in 22.0s, goal error 1.58e-07rad
+[gcal 16:52:37] move_to [2.4697, -2.5947, 0.9042, 2.7346, -2.4627, -0.7208]
+[gcal 16:52:56]   move done in 19.8s, goal error 4.63e-07rad
+[gcal 16:52:58]   measure pose 72 split=IDENTIFICATION usable n=30 sigma=0.447mm q_drift=0.0e+00
+[gcal 16:52:58] move_to [-0.2837, -0.6879, 1.5011, 2.8224, -0.0083, 0.3515]
+[gcal 16:53:23]   move done in 24.7s, goal error 4.20e-07rad
+[gcal 16:53:24]   measure pose 73 split=IDENTIFICATION usable n=30 sigma=0.608mm q_drift=0.0e+00
+[gcal 16:53:24] move_to [-0.5944, -1.4065, 1.9151, 1.6984, -0.271, 3.0683]
+[gcal 16:53:38]   move done in 13.9s, goal error 2.49e-07rad
+[gcal 16:53:40]   measure pose 74 split=VALIDATION usable n=30 sigma=0.512mm q_drift=0.0e+00
+[gcal 16:53:40] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:53:53]   move done in 13.2s, goal error 3.88e-07rad
+[gcal 16:53:55]   measure pose 75 split=DRIFT_REFERENCE usable n=30 sigma=0.208mm q_drift=0.0e+00
+[gcal 16:53:55] move_to [0.6484, -0.3738, 0.3093, 0.303, 2.9963, -2.5609]
+[gcal 16:54:10]   move done in 15.7s, goal error 4.68e-07rad
+[gcal 16:54:12]   measure pose 76 split=IDENTIFICATION usable n=30 sigma=0.545mm q_drift=0.0e+00
+[gcal 16:54:12] move_to [-0.6209, 0.1374, -1.6257, 1.1502, 1.1367, -1.9979]
+[gcal 16:54:26]   move done in 13.9s, goal error 4.83e-07rad
+[gcal 16:54:28]   measure pose 77 split=IDENTIFICATION usable n=30 sigma=0.529mm q_drift=0.0e+00
+[gcal 16:54:28] move_to [-2.0272, -1.2175, -0.9178, -0.1672, 0.9748, -1.9808]
+[gcal 16:54:40]   move done in 12.6s, goal error 3.56e-07rad
+[gcal 16:54:42]   measure pose 78 split=IDENTIFICATION usable n=30 sigma=0.466mm q_drift=0.0e+00
+[gcal 16:54:42] move_to [-3.0577, -2.083, -2.1946, 1.4407, 1.3028, 0.3932]
+[gcal 16:54:54]   move done in 12.2s, goal error 3.58e-07rad
+[gcal 16:54:56]   measure pose 79 split=IDENTIFICATION usable n=30 sigma=0.612mm q_drift=0.0e+00
+[gcal 16:54:56] move_to [-0.8663, 0.0728, -1.1124, 2.3326, -0.7982, 2.7548]
+[gcal 16:55:15]   move done in 19.7s, goal error 4.40e-07rad
+[gcal 16:55:17]   measure pose 80 split=IDENTIFICATION usable n=30 sigma=0.443mm q_drift=0.0e+00
+[gcal 16:55:17] move_to [0.8559, 0.1386, -0.1411, 2.0124, -1.4174, 2.6765]
+[gcal 16:55:32]   move done in 15.5s, goal error 4.58e-07rad
+[gcal 16:55:34]   measure pose 81 split=IDENTIFICATION usable n=30 sigma=0.450mm q_drift=0.0e+00
+[gcal 16:55:34] move_to [-2.4166, -2.1695, -1.1393, -2.7203, -1.7241, -1.349]
+[gcal 16:55:34]   move FAILED after 0.0s: WorkspaceError: forearm_link_0 collides with wrist_3_link_0 (self collision)
+[gcal 16:55:34] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:55:48]   move done in 14.5s, goal error 2.93e-07rad
+[gcal 16:55:48] move_to [-2.4166, -2.1695, -1.1393, -2.7203, -1.7241, -1.349]
+[gcal 16:56:13]   move done in 24.4s, goal error 3.31e-07rad
+[gcal 16:56:14]   measure pose 82 split=VALIDATION usable n=30 sigma=0.412mm q_drift=0.0e+00
+[gcal 16:56:14] move_to [-2.9202, -2.4012, -1.6161, -2.1054, -2.0443, -2.5572]
+[gcal 16:56:21]   move done in 6.2s, goal error 1.70e-06rad
+[gcal 16:56:22]   measure pose 83 split=IDENTIFICATION usable n=30 sigma=0.664mm q_drift=0.0e+00
+[gcal 16:56:22] move_to [0.9359, -0.1836, -1.444, -2.7583, 3.0727, -1.9732]
+[gcal 16:56:57]   move done in 34.6s, goal error 4.39e-07rad
+[gcal 16:56:58]   measure pose 84 split=IDENTIFICATION usable n=30 sigma=0.545mm q_drift=0.0e+00
+[gcal 16:56:58] move_to [2.5575, -3.1089, 1.3029, -2.7194, 3.123, -1.9925]
+[gcal 16:57:25]   move done in 26.2s, goal error 2.93e-07rad
+[gcal 16:57:26]   measure pose 85 split=IDENTIFICATION usable n=30 sigma=0.525mm q_drift=0.0e+00
+[gcal 16:57:26] move_to [0.3, -1.2, 1.1, -0.8, 1.4, 0.5]
+[gcal 16:57:46]   move done in 20.3s, goal error 9.62e-08rad
+[gcal 16:57:48]   measure pose 86 split=DRIFT_REFERENCE usable n=30 sigma=0.231mm q_drift=0.0e+00
+[gcal 16:57:48] babble done in 940s, dataset /runs/stage_b_20261208_103914/run.json, warnings: ['only 1.3% of the samples were usable (235650 sampled: 129727 outside the workspace box, 30853 in collision, 71797 not visible to the sensor, 273 without an allowed path from the start pose, 3000 kept): the settings leave a thin region to work in']
+[gcal 16:57:48] AdjustGraph
+[gcal 16:57:48] AdjustGraph outcome=accepted (held-out position RMS 2.628 mm -> 0.410 mm, all acceptance criteria passed)
+[gcal 16:57:48]   PASS held_out_improvement: 0.8442 (threshold 0.2)
+[gcal 16:57:48]   PASS held_out_tolerance_mm: 0.4095 (threshold 1)
+[gcal 16:57:48]   PASS overfit_ratio: 1.577 (threshold 2)
+[gcal 16:57:48]   PASS max_correction_mm: 1.377 (threshold 5)
+[gcal 16:57:48]   PASS max_correction_mrad: 0.855 (threshold 34.91)
+[gcal 16:57:48]   residuals identification: {'baseline': {'position_rms_mm': 2.2727830410879255, 'position_max_mm': 4.079300306759974, 'orientation_rms_mrad': 2.8279485885959788, 'orientation_max_mrad': 5.971825528210229}, 'calibrated': {'position_rms_mm': 0.2596386781688362, 'position_max_mm': 0.42907988976824296, 'orientation_rms_mrad': 2.3737218767228163, 'orientation_max_mrad': 5.157844353278897}}
+[gcal 16:57:48]   residuals held_out: {'baseline': {'position_rms_mm': 2.6278271755470306, 'position_max_mm': 3.6166857169799056, 'orientation_rms_mrad': 2.898744276907504, 'orientation_max_mrad': 4.37781421311162}, 'calibrated': {'position_rms_mm': 0.40950976041508147, 'position_max_mm': 0.7792402492890296, 'orientation_rms_mrad': 2.412651018872099, 'orientation_max_mrad': 3.2387995975646753}}
+[gcal 16:57:48] warning: SensorAccuracyWarning: using /camera/marker_pose, which resolves 0.663mm, not the 0.500mm target. calibration runs, but can't detect corrections smaller than that
+[gcal 16:57:49] precision vs truth: {'name': 'nominal', 'poses': 200, 'position_rms_mm': 2.0483656313261585, 'position_p95_mm': 2.970535703210287, 'position_max_mm': 3.9467587570526503, 'orientation_rms_mrad': 1.5938091231393574, 'fit_rms_mm': 2.152409593692896}
+[gcal 16:57:49] precision vs truth: {'name': 'calibrated', 'poses': 200, 'position_rms_mm': 0.17972313329640868, 'position_p95_mm': 0.2668426344385831, 'position_max_mm': 0.3438900891657805, 'orientation_rms_mrad': 0.35502657421226297, 'fit_rms_mm': 0.16777676821339307}
+[gcal 16:57:49] precision vs truth: {'name': 'true geometry (sag unmodelled)', 'poses': 200, 'position_rms_mm': 0.1068321439546233, 'position_p95_mm': 0.21203961543282585, 'position_max_mm': 0.25343395101087846, 'orientation_rms_mrad': 0.1007543644832166, 'fit_rms_mm': 0.09510414759114885}

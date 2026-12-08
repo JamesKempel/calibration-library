@@ -1,0 +1,244 @@
+schema: graph_calibration.result
+schema_version: 1
+created: '2026-12-08T16:57:48Z'
+library_version: 0.0.1
+outcome: accepted
+outcome_reason: held-out position RMS 2.628 mm -> 0.410 mm, all acceptance criteria passed
+inputs:
+  urdf_path: /runs/stage_b_20261208_103914/driver_robot_description.urdf
+  urdf_sha256: e278f9e1fddf0f6bacd3d0c80c8ce6326b1874a8a2cd9d1245abe2e132df95f1
+  model_hash: 7df973943710d5b5fddea2213dbb51eb8f1c7cdbe45c5a6ab0ab60ba922079c2
+  dataset_path: /runs/stage_b_20261208_103914/run.json
+  dataset_sha256: a4e4ce90eceb57a28d805a81e4b821d55b218f4bbca1b15576ef9c96caae091a
+outputs:
+  corrected_urdf_path: /runs/stage_b_20261208_103914/ur20.calibrated.urdf
+  corrected_urdf_sha256: f4ef47495c25b15b4bfed400065dd54eec5deaef7d3b6294bc00ccd48b098849
+  posterior_path: /runs/stage_b_20261208_103914/ur20.calibrated.posterior.npz
+  posterior_sha256: a4b1b6773c1832084c3775ae9a5b247a1d1dac49300e085320e0c7c5edf504d3
+conventions:
+  units: SI. lengths in m and angles in rad, except keys suffixed _mm / _mrad
+  twist_order: [vx, vy, vz, wx, wy, wz]
+  theta: right increment of the nominal joint placement, M = M_nominal * exp6(theta), in the joint's local frame
+  theta_std: 'the posterior standard deviation of theta, the gauge directions included: those stay at the prior''s size'
+  theta_std_determined: 'the standard deviation of what the data determined: theta_std with the gauge directions (see gauge)
+    removed. the one to judge a correction by'
+  rpy: URDF fixed-axis roll-pitch-yaw
+  quaternion_order: [x, y, z, w]
+  gauge: 'corrections are the smallest change from the nominal URDF that fits the data (minimum weighted norm). a rotation
+    about a joint''s own axis, or a translation along it, is not that joint''s encoder offset: those directions trade off
+    with the next joint''s placement, see identifiability.expected_redundancies. corrected values predict forward kinematics;
+    they are not physical measurements of individual links and are not comparable across robot units (mvp.md §5.5).'
+sensor:
+  key: /camera/marker_pose
+  mount: Cell
+  measurement_type: FullPose
+  frame_id: camera_color_optical_frame
+  resolvable_error_mm: 0.6629914203454105
+joints:
+- name: shoulder_pan_joint
+  calibrated: false
+  reason: its placement is absorbed by the base-side external transform T_sb (not a parameter)
+- name: shoulder_lift_joint
+  calibrated: true
+  theta: [-0.00022955257529848997, -6.669407046948987e-07, -0.00026079280379271314, 0.00014199290770260895, 5.256803525209481e-08,
+    0.00043677370908802484]
+  theta_std: [5.045948676877988e-05, 0.0009987523427907664, 0.0008662228094987143, 8.741566550586838e-05, 0.0009995898659277893,
+    0.000666871496035479]
+  theta_std_determined: [5.04588470115656e-05, 2.3838272143810198e-07, 1.8495328533438787e-05, 8.741539293583512e-05, 5.290744645647464e-08,
+    2.8529115468689885e-05]
+  correction_mm: 0.3474301596190833
+  correction_mrad: 0.459274712510661
+  origin_nominal:
+    xyz_m: [0.0, 0.0, 0.0]
+    rpy_rad: [1.570796327, 0.0, 0.0]
+  origin_corrected:
+    xyz_m: [-0.00022955243189909516, 0.00026079284660613034, -6.985565290850361e-07]
+    rpy_rad: [1.5709383199052525, -0.0004367737113524228, 2.1558562046664065e-08]
+- name: elbow_joint
+  calibrated: true
+  theta: [-0.0003460539735849677, -0.0003963925091323457, -0.000260742996845661, 0.00034044109425083866, 0.00010233254496778702,
+    9.510744489515886e-05]
+  theta_std: [6.47655967995111e-05, 0.0005760298317184519, 0.0008662228304134047, 6.256333242742127e-05, 0.00010413518433286472,
+    0.000779575082236471]
+  theta_std_determined: [6.47651705241613e-05, 4.210625160432616e-05, 1.849525942395584e-05, 6.256330152108981e-05, 0.00010413497882831891,
+    4.2841015164592704e-05]
+  correction_mm: 0.5872540193464201
+  correction_mrad: 0.3679911880585971
+  origin_nominal:
+    xyz_m: [-0.862, 0.0, 0.0]
+    rpy_rad: [0.0, 0.0, 0.0]
+  origin_corrected:
+    xyz_m: [-0.8623460484674759, -0.00039636457564937237, -0.0002607927617216462]
+    rpy_rad: [0.00034044596121907134, 0.0001023163535953664, 9.512486249141361e-05]
+- name: wrist_1_joint
+  calibrated: true
+  theta: [-0.00039346458061440367, -2.5105288575838766e-05, -0.0002608566989750854, -0.00024639435286100586, 0.0008151296588957772,
+    7.67787960695212e-05]
+  theta_std: [5.328252874827719e-05, 0.0005669287623094858, 0.0008662228264018737, 0.00017180686631523473, 0.00018483166718531025,
+    0.0008080314263879788]
+  theta_std_determined: [5.3278240788203226e-05, 6.174346057848549e-05, 1.8493541624447055e-05, 0.00017180598309559885, 0.00018483159217163854,
+    7.724724836961483e-05]
+  correction_mm: 0.4727481948809849
+  correction_mrad: 0.8550096616174662
+  origin_nominal:
+    xyz_m: [-0.7287, 0.0, 0.201]
+    rpy_rad: [0.0, 0.0, 0.0]
+  origin_corrected:
+    xyz_m: [-0.7290935698872256, -2.5152519521582586e-05, 0.2007393067887456]
+    rpy_rad: [-0.00024636311484549367, 0.0008151391087807269, 7.667839059832815e-05]
+- name: wrist_2_joint
+  calibrated: true
+  theta: [-0.0013311698535977193, -0.0002610400762817536, 0.00023384626082664024, -0.0001744346426869023, 0.00028882871208998803,
+    6.961054584028383e-07]
+  theta_std: [0.00013509425088242675, 0.0008662226509913755, 0.0007074338377974084, 0.00019760736438896524, 0.0008036215059336259,
+    0.0007159965656859442]
+  theta_std_determined: [4.474155182217932e-05, 1.8491892221699408e-05, 2.1503108782484794e-05, 0.00019760733831445892, 8.027030895255094e-05,
+    0.000136136082111967]
+  correction_mm: 1.376531568229059
+  correction_mrad: 0.33741658829950494
+  origin_nominal:
+    xyz_m: [0.0, -0.1593, -3.267297616249225e-11]
+    rpy_rad: [1.570796327, 0.0, 0.0]
+  origin_corrected:
+    xyz_m: [-0.0013311359712896824, -0.15953406126360553, -0.0002610201643663154]
+    rpy_rad: [1.5706218922592106, -6.709146380678987e-07, 0.00028882877133762364]
+- name: wrist_3_joint
+  calibrated: true
+  theta: [0.0010067262025667835, -0.00023363125800612296, -1.4527170967131707e-06, 0.0007511053231210072, -0.00015603395547271882,
+    -1.0729430866090115e-06]
+  theta_std: [0.00012073211515868185, 0.0007074337241919423, 0.0009987523164857693, 0.0002661646049874228, 0.0007169700526381801,
+    0.0009995818717261067]
+  theta_std_determined: [5.302974597434017e-05, 2.1503146859830965e-05, 1.8038105351497413e-07, 0.00026616459356338214, 0.00014116722329763105,
+    2.610066663067883e-07]
+  correction_mm: 1.0334811667421981
+  correction_mrad: 0.7671420682559629
+  origin_nominal:
+    xyz_m: [0.0, 0.1543, -3.1647459019915597e-11]
+    rpy_rad: [1.570796326589793, 3.141592653589793, 3.141592653589793]
+  origin_corrected:
+    xyz_m: [0.0010067261910453194, 0.15429853808384736, 0.00023363121856398152]
+    rpy_rad: [1.5715474318261586, 3.1415937851317066, 3.141748687127648]
+external_transforms:
+- name: T_sb
+  description: sensor <- world. includes the base placement error, the first joint's placement is not a parameter
+  parent: camera_color_optical_frame
+  child: world
+  xyz_m: [-0.4079420636579068, -0.23505990626478848, 3.2753681982079472]
+  quat_xyzw: [-0.11598713089951976, 0.8626300446825669, -0.06590779204733183, 0.4879267920744832]
+  rpy_rad: [-2.726726486650466, 0.9728824101398552, -2.65259942443268]
+  std: [0.00011125148960165419, 9.705900298861162e-05, 0.0010032554596379752, 5.688212513616506e-05, 7.12087982419563e-05,
+    0.0010014517346306829]
+  change_from_bootstrap_mm: 2.3410554848385443
+  change_from_bootstrap_mrad: 0.9725920334860806
+- name: X_m
+  description: tip <- marker
+  parent: tool0
+  child: marker
+  xyz_m: [-1.762288447430341e-05, 0.08002032956767646, 0.03974671808146732]
+  quat_xyzw: [0.11401910633297015, -0.1668684843771108, -0.019305231058749095, 0.9791740705137596]
+  rpy_rad: [0.24513720713769604, -0.32824714437604285, -0.08022340032131092]
+  std: [0.00033366593731070065, 0.00023364870280657602, 0.000920498349073751, 0.00043882188466080494, 0.00037657802405135365,
+    0.0009700985221526884]
+  change_from_bootstrap_mm: 0.6913788034881664
+  change_from_bootstrap_mrad: 2.0133561694065003
+identifiability:
+  parameters: 42
+  rank: 30
+  expected_rank: 30
+  expected_redundancies:
+  - joint: shoulder_pan_joint
+    directions: rotation about and translation along its axis
+    between: [T_sb, shoulder_lift_joint placement]
+    count: 2
+  - joint: shoulder_lift_joint
+    directions: rotation about and translation along its axis
+    between: [shoulder_lift_joint placement, elbow_joint placement]
+    count: 2
+  - joint: elbow_joint
+    directions: rotation about and translation along its axis
+    between: [elbow_joint placement, wrist_1_joint placement]
+    count: 2
+  - joint: wrist_1_joint
+    directions: rotation about and translation along its axis
+    between: [wrist_1_joint placement, wrist_2_joint placement]
+    count: 2
+  - joint: wrist_2_joint
+    directions: rotation about and translation along its axis
+    between: [wrist_2_joint placement, wrist_3_joint placement]
+    count: 2
+  - joint: wrist_3_joint
+    directions: rotation about and translation along its axis
+    between: [wrist_3_joint placement, X_m]
+    count: 2
+  unexpected_unidentified: []
+residuals:
+  chi2_reduced: 0.4909832717138306
+  identification:
+    poses: 42
+    baseline:
+      position_rms_mm: 2.2727830410879255
+      position_max_mm: 4.079300306759974
+      orientation_rms_mrad: 2.8279485885959788
+      orientation_max_mrad: 5.971825528210229
+    calibrated:
+      position_rms_mm: 0.2596386781688362
+      position_max_mm: 0.42907988976824296
+      orientation_rms_mrad: 2.3737218767228163
+      orientation_max_mrad: 5.157844353278897
+  held_out:
+    poses: 10
+    baseline:
+      position_rms_mm: 2.6278271755470306
+      position_max_mm: 3.6166857169799056
+      orientation_rms_mrad: 2.898744276907504
+      orientation_max_mrad: 4.37781421311162
+    calibrated:
+      position_rms_mm: 0.40950976041508147
+      position_max_mm: 0.7792402492890296
+      orientation_rms_mrad: 2.412651018872099
+      orientation_max_mrad: 3.2387995975646753
+acceptance:
+- criterion: held_out_improvement
+  value: 0.8441641199901837
+  threshold: 0.2
+  passed: true
+- criterion: held_out_tolerance_mm
+  value: 0.40950976041508147
+  threshold: 1.0
+  passed: true
+- criterion: overfit_ratio
+  value: 1.5772294147514805
+  threshold: 2.0
+  passed: true
+- criterion: max_correction_mm
+  value: 1.376531568229059
+  threshold: 5.0
+  passed: true
+- criterion: max_correction_mrad
+  value: 0.8550096616174662
+  threshold: 34.90658503988659
+  passed: true
+solver:
+  iterations: 7
+  termination: converged
+  message: gradient below tolerance
+  final_cost: 57.29131030545165
+  downweighted_pose_ids: []
+  baseline:
+    termination: converged
+    iterations: 37
+drift:
+  model: linear
+  references: 5
+  significant: false
+  detectable_position_mm: 0.4756567128504655
+  rate_position_m_per_s: [9.351721819680109e-08, 6.291986956528279e-08, 5.980851297792645e-08]
+  rate_orientation_rad_per_s: [4.6627241940519266e-07, 1.837293279654128e-07, 2.024788679596923e-06]
+  total_position_mm: 0.11911289114981875
+  total_position_std_mm: 0.20424925500675198
+  scatter_position_mm: 0.12074326197215954
+  total_orientation_mrad: 1.9471692894365171
+  exceeds_resolvable: false
+warnings: ['only 1.3% of the samples were usable (235650 sampled: 129727 outside the workspace box, 30853 in collision, 71797
+    not visible to the sensor, 273 without an allowed path from the start pose, 3000 kept): the settings leave a thin region
+    to work in']

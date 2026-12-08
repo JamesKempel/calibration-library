@@ -1,0 +1,187 @@
+{
+  "schema": "graph_calibration.dataset",
+  "schema_version": 1,
+  "created": "2026-12-08T16:57:48Z",
+  "library_version": "0.0.1",
+  "arrays": {
+    "file": "run.npz",
+    "sha256": "ed24fa11f665ec788e018c5193ad17a081fc794ef378f79a546e1d79d5b80fa1"
+  },
+  "robot": {
+    "urdf_path": "/runs/stage_b_20261208_103914/driver_robot_description.urdf",
+    "urdf_sha256": "e278f9e1fddf0f6bacd3d0c80c8ce6326b1874a8a2cd9d1245abe2e132df95f1",
+    "model_hash": "7df973943710d5b5fddea2213dbb51eb8f1c7cdbe45c5a6ab0ab60ba922079c2",
+    "joint_names": [
+      "shoulder_pan_joint",
+      "shoulder_lift_joint",
+      "elbow_joint",
+      "wrist_1_joint",
+      "wrist_2_joint",
+      "wrist_3_joint"
+    ],
+    "joint_types": [
+      "revolute",
+      "revolute",
+      "revolute",
+      "revolute",
+      "revolute",
+      "revolute"
+    ],
+    "base_pose": {
+      "parent": "world",
+      "child": "base",
+      "xyz_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quat_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "measured_frame": "tool0",
+    "driver_type": "PosVelo"
+  },
+  "sensor": {
+    "key": "/camera/marker_pose",
+    "topic": "/camera/marker_pose",
+    "child_frame": null,
+    "msg_type": "geometry_msgs/msg/PoseStamped",
+    "frame_id": "camera_color_optical_frame",
+    "mount": "Cell",
+    "carrier_link": null,
+    "measurement_type": "FullPose",
+    "source_kind": "Vision",
+    "position_noise_m": 0.00022099714011513682,
+    "orientation_noise_rad": 0.0017383363093621115,
+    "resolvable_error_m": 0.0006629914203454104,
+    "declared": true,
+    "stamps_match_encoders": false
+  },
+  "bootstrap": {
+    "transforms": {
+      "T_sb": {
+        "parent": "camera_color_optical_frame",
+        "child": "world",
+        "xyz_m": [
+          -0.4087408927780466,
+          -0.23621948342601842,
+          3.2734979592854927
+        ],
+        "quat_xyzw": [
+          -0.11625362150944912,
+          0.8626221671522603,
+          -0.0655011266254148,
+          0.4879320594450394
+        ]
+      },
+      "X_m": {
+        "parent": "tool0",
+        "child": "marker",
+        "xyz_m": [
+          -0.00014627240474065817,
+          0.07966248185483199,
+          0.040324125186775125
+        ],
+        "quat_xyzw": [
+          0.11470548061029753,
+          -0.167290874254388,
+          -0.018718685038574257,
+          0.9790332103353746
+        ]
+      }
+    },
+    "points": {},
+    "stats": {
+      "kabsch_rms_mm": 0.17709438687691417,
+      "linear_rms_mm": 0.2314248313875408,
+      "step_c_rms_mm": 0.23432961224227483,
+      "linear_condition": 13.232047386416353
+    }
+  },
+  "settings": {
+    "workspace": {
+      "lower_m": [
+        -1.6,
+        -1.6,
+        0.05
+      ],
+      "upper_m": [
+        1.6,
+        1.6,
+        2.0
+      ]
+    },
+    "cell": [],
+    "visibility": "default",
+    "velocity_fraction": 0.1,
+    "dwell_sec": 1.0,
+    "settle_timeout_sec": 10.0,
+    "samples_per_pose": 30,
+    "take_timeout_sec": null,
+    "loss_limit": 3,
+    "pose_margin": 0.2,
+    "held_out": 10,
+    "drift_every": 10,
+    "sanity_bound_m": 0.005,
+    "clearance_m": 0.03,
+    "self_clearance_m": 0.05,
+    "convex_hulls": true,
+    "all_links_in_box": true,
+    "box_margin_m": 0.01,
+    "mounting_surface": true,
+    "run_phase0": true,
+    "max_continuations": 5,
+    "seed": 0,
+    "allowed_contacts": [],
+    "candidates": {
+      "pool_size": 3000,
+      "limit_margin_rad": 0.1,
+      "max_samples_per_candidate": 100,
+      "low_yield": 0.02
+    },
+    "selection": {
+      "redundancy": 5.0,
+      "margin": 0.2,
+      "held_out": 10,
+      "samples_per_pose": 30,
+      "length_scale_m": 1.0,
+      "rank_tolerance": 1e-08,
+      "neighbourhood_rad": 0.2
+    }
+  },
+  "drift": {
+    "model": "linear",
+    "references": 5,
+    "significant": false,
+    "detectable_position_mm": 0.4756567128504655,
+    "rate_position_m_per_s": [
+      9.351721819680109e-08,
+      6.291986956528279e-08,
+      5.980851297792645e-08
+    ],
+    "rate_orientation_rad_per_s": [
+      4.6627241940519266e-07,
+      1.837293279654128e-07,
+      2.024788679596923e-06
+    ],
+    "total_position_mm": 0.11911289114981875,
+    "total_position_std_mm": 0.20424925500675198,
+    "scatter_position_mm": 0.12074326197215954,
+    "total_orientation_mrad": 1.9471692894365171,
+    "exceeds_resolvable": false
+  },
+  "skipped": [],
+  "lost_regions": [],
+  "independence": {
+    "noise_floor_ok": true,
+    "fits_too_well": null,
+    "jitter_correlation": null
+  },
+  "warnings": [
+    "only 1.3% of the samples were usable (235650 sampled: 129727 outside the workspace box, 30853 in collision, 71797 not visible to the sensor, 273 without an allowed path from the start pose, 3000 kept): the settings leave a thin region to work in"
+  ]
+}

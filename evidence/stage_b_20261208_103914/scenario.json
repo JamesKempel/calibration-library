@@ -1,0 +1,68 @@
+{
+  "urdf_path": "/runs/stage_b_20261208_103914/driver_robot_description.urdf",
+  "packages": {
+    "ur_description": "/opt/ros/jazzy/share/ur_description"
+  },
+  "mount": "Cell",
+  "measurement_type": "FullPose",
+  "noise": {
+    "name": "realistic",
+    "sensor": {
+      "sigma_m": 0.0002,
+      "sigma_rad": 0.002,
+      "reference_distance_m": 1.5,
+      "distance_exponent": 2.0,
+      "window_sigma_m": 5e-05,
+      "window_sigma_rad": 0.0003,
+      "correlation": 0.6,
+      "scale_error": 0.0001,
+      "outlier_probability": 0.003,
+      "outlier_m": 0.01,
+      "flip_probability": 0.002,
+      "dropout_probability": 0.02,
+      "drift_m_per_s": 0.0
+    },
+    "motor": {
+      "encoder_resolution_rad": 6e-06,
+      "repeatability_rad": 2e-05,
+      "backlash_rad": 3e-05,
+      "zero_offset_rad": 0.0002,
+      "compliance_rad_per_nm": 5e-07,
+      "ringing_sec": 0.4,
+      "ringing_rad_s": 0.01
+    }
+  },
+  "seed": 1,
+  "start": [
+    0.3,
+    -1.2,
+    1.1,
+    -0.8,
+    1.4,
+    0.5
+  ],
+  "tip_frame": "tool0",
+  "carrier_link": "wrist_3_link",
+  "placement_error_m": 0.0005,
+  "placement_error_rad": 0.0005,
+  "camera_distance_m": 1.6,
+  "real_view_half_angle_rad": 0.6981317007977318,
+  "real_view_max_tilt_rad": 1.1344640137963142,
+  "marker_offset_m": [
+    0.0,
+    0.08,
+    0.04
+  ],
+  "workspace_lower": [
+    -1.6,
+    -1.6,
+    0.05
+  ],
+  "workspace_upper": [
+    1.6,
+    1.6,
+    2.0
+  ],
+  "cell": [],
+  "allowed_contacts": []
+}

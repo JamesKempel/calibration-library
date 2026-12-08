@@ -1,0 +1,262 @@
+{
+  "stage": "/runs/stage_b_20261208_103914",
+  "started": 1796748128.048993,
+  "args": {
+    "urdf": "/runs/stage_b_20261208_103914/driver_robot_description.urdf",
+    "ur_description": "/opt/ros/jazzy/share/ur_description",
+    "out": "/runs/stage_b_20261208_103914",
+    "scenario": "/runs/stage_b_20261208_103914/scenario.json",
+    "topic": "/camera/marker_pose",
+    "velocity_fraction": 0.1,
+    "dwell": 1.0,
+    "seed": 0,
+    "no_phase0": false,
+    "max_state_age": null,
+    "trajectory_controller": null,
+    "skip_adjust": false,
+    "no_trace": false,
+    "clearance": null,
+    "self_clearance": 0.05,
+    "floor": false,
+    "angular_accuracy": 0.01
+  },
+  "warnings": [
+    "SensorAccuracyWarning: using /camera/marker_pose, which resolves 0.663mm, not the 0.500mm target. calibration runs, but can't detect corrections smaller than that"
+  ],
+  "library_src": {
+    "sha256": "30010064efc20725",
+    "newest_mtime": "2026-11-26 04:00:58"
+  },
+  "driver_type": "PosVelo",
+  "active_controllers": {
+    "friction_model_controller": [
+      "friction_model/viscous_0",
+      "friction_model/viscous_1",
+      "friction_model/viscous_2",
+      "friction_model/viscous_3",
+      "friction_model/viscous_4",
+      "friction_model/viscous_5",
+      "friction_model/coulomb_0",
+      "friction_model/coulomb_1",
+      "friction_model/coulomb_2",
+      "friction_model/coulomb_3",
+      "friction_model/coulomb_4",
+      "friction_model/coulomb_5",
+      "friction_model/async_success"
+    ],
+    "gravity_update_controller": [
+      "gravity/x",
+      "gravity/y",
+      "gravity/z",
+      "gravity/gravity_async_success"
+    ],
+    "tcp_pose_broadcaster": [],
+    "scaled_joint_trajectory_controller": [
+      "shoulder_pan_joint/position",
+      "shoulder_lift_joint/position",
+      "elbow_joint/position",
+      "wrist_1_joint/position",
+      "wrist_2_joint/position",
+      "wrist_3_joint/position"
+    ],
+    "io_and_status_controller": [
+      "gpio/standard_digital_output_cmd_0",
+      "gpio/standard_digital_output_cmd_1",
+      "gpio/standard_digital_output_cmd_2",
+      "gpio/standard_digital_output_cmd_3",
+      "gpio/standard_digital_output_cmd_4",
+      "gpio/standard_digital_output_cmd_5",
+      "gpio/standard_digital_output_cmd_6",
+      "gpio/standard_digital_output_cmd_7",
+      "gpio/standard_digital_output_cmd_8",
+      "gpio/standard_digital_output_cmd_9",
+      "gpio/standard_digital_output_cmd_10",
+      "gpio/standard_digital_output_cmd_11",
+      "gpio/standard_digital_output_cmd_12",
+      "gpio/standard_digital_output_cmd_13",
+      "gpio/standard_digital_output_cmd_14",
+      "gpio/standard_digital_output_cmd_15",
+      "gpio/standard_digital_output_cmd_16",
+      "gpio/standard_digital_output_cmd_17",
+      "gpio/standard_analog_output_cmd_0",
+      "gpio/standard_analog_output_cmd_1",
+      "gpio/tool_voltage_cmd",
+      "gpio/io_async_success",
+      "speed_scaling/target_speed_fraction_cmd",
+      "speed_scaling/target_speed_fraction_async_success",
+      "resend_robot_program/resend_robot_program_cmd",
+      "resend_robot_program/resend_robot_program_async_success",
+      "payload/mass",
+      "payload/cog.x",
+      "payload/cog.y",
+      "payload/cog.z",
+      "payload/payload_async_success",
+      "zero_ftsensor/zero_ftsensor_cmd",
+      "zero_ftsensor/zero_ftsensor_async_success",
+      "hand_back_control/hand_back_control_cmd",
+      "hand_back_control/hand_back_control_async_success",
+      "gpio/analog_output_domain_cmd",
+      "payload/inertia.ixx",
+      "payload/inertia.iyy",
+      "payload/inertia.izz",
+      "payload/inertia.ixy",
+      "payload/inertia.ixz",
+      "payload/inertia.iyz",
+      "payload/transition_time"
+    ],
+    "speed_scaling_state_broadcaster": [],
+    "ur_configuration_controller": [],
+    "force_torque_sensor_broadcaster": [],
+    "joint_state_broadcaster": []
+  },
+  "joint_controllers": {
+    "scaled_joint_trajectory_controller": [
+      "shoulder_pan_joint/position",
+      "shoulder_lift_joint/position",
+      "elbow_joint/position",
+      "wrist_1_joint/position",
+      "wrist_2_joint/position",
+      "wrist_3_joint/position"
+    ]
+  },
+  "safe_stop": {
+    "deactivate": [
+      "scaled_joint_trajectory_controller"
+    ],
+    "activate": []
+  },
+  "finished": 1796749069.0822067,
+  "babble_sec": 939.8800568949955,
+  "babble_warnings": [
+    "only 1.3% of the samples were usable (235650 sampled: 129727 outside the workspace box, 30853 in collision, 71797 not visible to the sensor, 273 without an allowed path from the start pose, 3000 kept): the settings leave a thin region to work in"
+  ],
+  "dataset": "/runs/stage_b_20261208_103914/run.json",
+  "accepted": true,
+  "outputs": {
+    "yaml": "/runs/stage_b_20261208_103914/ur20.calibrated.yaml",
+    "urdf": "/runs/stage_b_20261208_103914/ur20.calibrated.urdf",
+    "posterior": "/runs/stage_b_20261208_103914/ur20.calibrated.posterior.npz"
+  },
+  "evaluation": {
+    "outcome": "accepted",
+    "reason": "held-out position RMS 2.628 mm -> 0.410 mm, all acceptance criteria passed",
+    "criteria": [
+      {
+        "name": "held_out_improvement",
+        "value": 0.8441641199901837,
+        "threshold": 0.2,
+        "passed": true
+      },
+      {
+        "name": "held_out_tolerance_mm",
+        "value": 0.40950976041508147,
+        "threshold": 1.0,
+        "passed": true
+      },
+      {
+        "name": "overfit_ratio",
+        "value": 1.5772294147514805,
+        "threshold": 2.0,
+        "passed": true
+      },
+      {
+        "name": "max_correction_mm",
+        "value": 1.376531568229059,
+        "threshold": 5.0,
+        "passed": true
+      },
+      {
+        "name": "max_correction_mrad",
+        "value": 0.8550096616174662,
+        "threshold": 34.90658503988659,
+        "passed": true
+      }
+    ],
+    "residuals": {
+      "identification": {
+        "baseline": {
+          "position_rms_mm": 2.2727830410879255,
+          "position_max_mm": 4.079300306759974,
+          "orientation_rms_mrad": 2.8279485885959788,
+          "orientation_max_mrad": 5.971825528210229
+        },
+        "calibrated": {
+          "position_rms_mm": 0.2596386781688362,
+          "position_max_mm": 0.42907988976824296,
+          "orientation_rms_mrad": 2.3737218767228163,
+          "orientation_max_mrad": 5.157844353278897
+        }
+      },
+      "held_out": {
+        "baseline": {
+          "position_rms_mm": 2.6278271755470306,
+          "position_max_mm": 3.6166857169799056,
+          "orientation_rms_mrad": 2.898744276907504,
+          "orientation_max_mrad": 4.37781421311162
+        },
+        "calibrated": {
+          "position_rms_mm": 0.40950976041508147,
+          "position_max_mm": 0.7792402492890296,
+          "orientation_rms_mrad": 2.412651018872099,
+          "orientation_max_mrad": 3.2387995975646753
+        }
+      }
+    },
+    "corrections": [
+      {
+        "joint": "shoulder_lift_joint",
+        "correction_mm": 0.3474301596190833,
+        "correction_mrad": 0.459274712510661
+      },
+      {
+        "joint": "elbow_joint",
+        "correction_mm": 0.5872540193464201,
+        "correction_mrad": 0.3679911880585971
+      },
+      {
+        "joint": "wrist_1_joint",
+        "correction_mm": 0.4727481948809849,
+        "correction_mrad": 0.8550096616174662
+      },
+      {
+        "joint": "wrist_2_joint",
+        "correction_mm": 1.376531568229059,
+        "correction_mrad": 0.33741658829950494
+      },
+      {
+        "joint": "wrist_3_joint",
+        "correction_mm": 1.0334811667421981,
+        "correction_mrad": 0.7671420682559629
+      }
+    ]
+  },
+  "precision_vs_truth": [
+    {
+      "name": "nominal",
+      "poses": 200,
+      "position_rms_mm": 2.0483656313261585,
+      "position_p95_mm": 2.970535703210287,
+      "position_max_mm": 3.9467587570526503,
+      "orientation_rms_mrad": 1.5938091231393574,
+      "fit_rms_mm": 2.152409593692896
+    },
+    {
+      "name": "calibrated",
+      "poses": 200,
+      "position_rms_mm": 0.17972313329640868,
+      "position_p95_mm": 0.2668426344385831,
+      "position_max_mm": 0.3438900891657805,
+      "orientation_rms_mrad": 0.35502657421226297,
+      "fit_rms_mm": 0.16777676821339307
+    },
+    {
+      "name": "true geometry (sag unmodelled)",
+      "poses": 200,
+      "position_rms_mm": 0.1068321439546233,
+      "position_p95_mm": 0.21203961543282585,
+      "position_max_mm": 0.25343395101087846,
+      "orientation_rms_mrad": 0.1007543644832166,
+      "fit_rms_mm": 0.09510414759114885
+    }
+  ]
+}

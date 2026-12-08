@@ -1,0 +1,615 @@
+{"t": 1796748123.0270822, "kind": "observer", "started": true}
+{"t": 1796748123.0275812, "kind": "goal", "id": "d2c29133", "status": "SUCCEEDED"}
+{"t": 1796748123.0278606, "kind": "arm", "moving": false}
+{"t": 1796748123.0279264, "kind": "robot_mode", "mode": 7}
+{"t": 1796748123.0279639, "kind": "safety_mode", "mode": 1}
+{"t": 1796748123.028, "kind": "program_running", "running": true}
+{"t": 1796748123.0284798, "kind": "controller", "name": "joint_trajectory_controller", "state": "inactive"}
+{"t": 1796748123.028502, "kind": "controller", "name": "scaled_joint_trajectory_controller", "state": "active"}
+{"t": 1796748123.0285094, "kind": "controller", "name": "passthrough_trajectory_controller", "state": "inactive"}
+{"t": 1796748135.0797634, "kind": "goal", "id": "cb7f6a2d", "status": "EXECUTING"}
+{"t": 1796748135.188195, "kind": "arm", "moving": true}
+{"t": 1796748136.1799924, "kind": "goal", "id": "cb7f6a2d", "status": "SUCCEEDED"}
+{"t": 1796748136.230127, "kind": "arm", "moving": false}
+{"t": 1796748137.8048854, "kind": "goal", "id": "16017eaf", "status": "EXECUTING"}
+{"t": 1796748137.9101589, "kind": "arm", "moving": true}
+{"t": 1796748138.6051283, "kind": "goal", "id": "16017eaf", "status": "SUCCEEDED"}
+{"t": 1796748138.6401222, "kind": "arm", "moving": false}
+{"t": 1796748140.257005, "kind": "goal", "id": "45b5a4c0", "status": "EXECUTING"}
+{"t": 1796748140.3601701, "kind": "arm", "moving": true}
+{"t": 1796748141.0572593, "kind": "goal", "id": "45b5a4c0", "status": "SUCCEEDED"}
+{"t": 1796748141.0901482, "kind": "arm", "moving": false}
+{"t": 1796748142.7344203, "kind": "goal", "id": "6f774b9b", "status": "EXECUTING"}
+{"t": 1796748142.8381512, "kind": "arm", "moving": true}
+{"t": 1796748143.5347345, "kind": "goal", "id": "6f774b9b", "status": "SUCCEEDED"}
+{"t": 1796748143.568141, "kind": "arm", "moving": false}
+{"t": 1796748145.1569738, "kind": "goal", "id": "d8b887c7", "status": "EXECUTING"}
+{"t": 1796748145.2602038, "kind": "arm", "moving": true}
+{"t": 1796748145.957253, "kind": "goal", "id": "d8b887c7", "status": "SUCCEEDED"}
+{"t": 1796748145.9901435, "kind": "arm", "moving": false}
+{"t": 1796748147.5949295, "kind": "goal", "id": "b9dc0deb", "status": "EXECUTING"}
+{"t": 1796748147.7042027, "kind": "arm", "moving": true}
+{"t": 1796748148.6952689, "kind": "goal", "id": "b9dc0deb", "status": "SUCCEEDED"}
+{"t": 1796748148.746151, "kind": "arm", "moving": false}
+{"t": 1796748150.3643384, "kind": "goal", "id": "07ccb442", "status": "EXECUTING"}
+{"t": 1796748150.4681683, "kind": "arm", "moving": true}
+{"t": 1796748151.1646821, "kind": "goal", "id": "07ccb442", "status": "SUCCEEDED"}
+{"t": 1796748151.2001905, "kind": "arm", "moving": false}
+{"t": 1796748152.7784345, "kind": "goal", "id": "b53cb5e3", "status": "EXECUTING"}
+{"t": 1796748152.8821476, "kind": "arm", "moving": true}
+{"t": 1796748153.5786238, "kind": "goal", "id": "b53cb5e3", "status": "SUCCEEDED"}
+{"t": 1796748153.6141944, "kind": "arm", "moving": false}
+{"t": 1796748155.2487888, "kind": "goal", "id": "2c5111d1", "status": "EXECUTING"}
+{"t": 1796748155.352156, "kind": "arm", "moving": true}
+{"t": 1796748156.0490227, "kind": "goal", "id": "2c5111d1", "status": "SUCCEEDED"}
+{"t": 1796748156.0821366, "kind": "arm", "moving": false}
+{"t": 1796748157.6579962, "kind": "goal", "id": "5cff6203", "status": "EXECUTING"}
+{"t": 1796748157.7601705, "kind": "arm", "moving": true}
+{"t": 1796748158.4585328, "kind": "goal", "id": "5cff6203", "status": "SUCCEEDED"}
+{"t": 1796748158.4902341, "kind": "arm", "moving": false}
+{"t": 1796748160.1034124, "kind": "goal", "id": "265f3c53", "status": "EXECUTING"}
+{"t": 1796748160.2122343, "kind": "arm", "moving": true}
+{"t": 1796748161.2035427, "kind": "goal", "id": "265f3c53", "status": "SUCCEEDED"}
+{"t": 1796748161.2541463, "kind": "arm", "moving": false}
+{"t": 1796748162.8411236, "kind": "goal", "id": "a6a82b83", "status": "EXECUTING"}
+{"t": 1796748162.9461658, "kind": "arm", "moving": true}
+{"t": 1796748163.6413527, "kind": "goal", "id": "a6a82b83", "status": "SUCCEEDED"}
+{"t": 1796748163.6761723, "kind": "arm", "moving": false}
+{"t": 1796748165.3035085, "kind": "goal", "id": "6d554b59", "status": "EXECUTING"}
+{"t": 1796748165.4062119, "kind": "arm", "moving": true}
+{"t": 1796748166.1038237, "kind": "goal", "id": "6d554b59", "status": "SUCCEEDED"}
+{"t": 1796748166.1361554, "kind": "arm", "moving": false}
+{"t": 1796748167.7708516, "kind": "goal", "id": "2ac3a66e", "status": "EXECUTING"}
+{"t": 1796748167.874146, "kind": "arm", "moving": true}
+{"t": 1796748168.5711696, "kind": "goal", "id": "2ac3a66e", "status": "SUCCEEDED"}
+{"t": 1796748168.6041496, "kind": "arm", "moving": false}
+{"t": 1796748170.171161, "kind": "goal", "id": "ebdfd85a", "status": "EXECUTING"}
+{"t": 1796748170.274154, "kind": "arm", "moving": true}
+{"t": 1796748170.9714148, "kind": "goal", "id": "ebdfd85a", "status": "SUCCEEDED"}
+{"t": 1796748171.0064037, "kind": "arm", "moving": false}
+{"t": 1796748172.56891, "kind": "goal", "id": "dcbbcae2", "status": "EXECUTING"}
+{"t": 1796748172.6801498, "kind": "arm", "moving": true}
+{"t": 1796748173.9193106, "kind": "goal", "id": "dcbbcae2", "status": "SUCCEEDED"}
+{"t": 1796748173.9361467, "kind": "arm", "moving": false}
+{"t": 1796748175.5165944, "kind": "goal", "id": "a8baa562", "status": "EXECUTING"}
+{"t": 1796748175.6241403, "kind": "arm", "moving": true}
+{"t": 1796748176.466772, "kind": "goal", "id": "a8baa562", "status": "SUCCEEDED"}
+{"t": 1796748176.5041392, "kind": "arm", "moving": false}
+{"t": 1796748178.0980983, "kind": "goal", "id": "a696bb49", "status": "EXECUTING"}
+{"t": 1796748178.202178, "kind": "arm", "moving": true}
+{"t": 1796748179.0483258, "kind": "goal", "id": "a696bb49", "status": "SUCCEEDED"}
+{"t": 1796748179.0841548, "kind": "arm", "moving": false}
+{"t": 1796748180.6585352, "kind": "goal", "id": "0420d51c", "status": "EXECUTING"}
+{"t": 1796748180.7642412, "kind": "arm", "moving": true}
+{"t": 1796748181.6087584, "kind": "goal", "id": "0420d51c", "status": "SUCCEEDED"}
+{"t": 1796748181.6461766, "kind": "arm", "moving": false}
+{"t": 1796748183.2283216, "kind": "goal", "id": "6b48c443", "status": "EXECUTING"}
+{"t": 1796748183.334144, "kind": "arm", "moving": true}
+{"t": 1796748184.178434, "kind": "goal", "id": "6b48c443", "status": "SUCCEEDED"}
+{"t": 1796748184.216148, "kind": "arm", "moving": false}
+{"t": 1796748185.7791457, "kind": "goal", "id": "caed0fff", "status": "EXECUTING"}
+{"t": 1796748185.8942535, "kind": "arm", "moving": true}
+{"t": 1796748187.379366, "kind": "goal", "id": "caed0fff", "status": "SUCCEEDED"}
+{"t": 1796748187.402147, "kind": "arm", "moving": false}
+{"t": 1796748189.0310771, "kind": "goal", "id": "750f3722", "status": "EXECUTING"}
+{"t": 1796748189.1403542, "kind": "arm", "moving": true}
+{"t": 1796748190.1813788, "kind": "goal", "id": "750f3722", "status": "SUCCEEDED"}
+{"t": 1796748190.1981375, "kind": "arm", "moving": false}
+{"t": 1796748191.8428073, "kind": "goal", "id": "37ff05be", "status": "EXECUTING"}
+{"t": 1796748191.9521306, "kind": "arm", "moving": true}
+{"t": 1796748192.9930356, "kind": "goal", "id": "37ff05be", "status": "SUCCEEDED"}
+{"t": 1796748193.0101635, "kind": "arm", "moving": false}
+{"t": 1796748194.6055474, "kind": "goal", "id": "2dea0c1f", "status": "EXECUTING"}
+{"t": 1796748194.7141645, "kind": "arm", "moving": true}
+{"t": 1796748195.755831, "kind": "goal", "id": "2dea0c1f", "status": "SUCCEEDED"}
+{"t": 1796748195.7721395, "kind": "arm", "moving": false}
+{"t": 1796748197.3684874, "kind": "goal", "id": "3681e747", "status": "EXECUTING"}
+{"t": 1796748197.4781625, "kind": "arm", "moving": true}
+{"t": 1796748198.5187407, "kind": "goal", "id": "3681e747", "status": "SUCCEEDED"}
+{"t": 1796748198.53415, "kind": "arm", "moving": false}
+{"t": 1796748200.1110895, "kind": "goal", "id": "7300aa93", "status": "EXECUTING"}
+{"t": 1796748200.2281528, "kind": "arm", "moving": true}
+{"t": 1796748201.8613353, "kind": "goal", "id": "7300aa93", "status": "SUCCEEDED"}
+{"t": 1796748201.8941853, "kind": "arm", "moving": false}
+{"t": 1796748203.522362, "kind": "goal", "id": "36b00165", "status": "EXECUTING"}
+{"t": 1796748203.6341524, "kind": "arm", "moving": true}
+{"t": 1796748204.7725284, "kind": "goal", "id": "36b00165", "status": "SUCCEEDED"}
+{"t": 1796748204.802164, "kind": "arm", "moving": false}
+{"t": 1796748206.4072123, "kind": "goal", "id": "fa9f9fc3", "status": "EXECUTING"}
+{"t": 1796748206.5181756, "kind": "arm", "moving": true}
+{"t": 1796748207.657438, "kind": "goal", "id": "fa9f9fc3", "status": "SUCCEEDED"}
+{"t": 1796748207.6881506, "kind": "arm", "moving": false}
+{"t": 1796748209.257329, "kind": "goal", "id": "cf43ebba", "status": "EXECUTING"}
+{"t": 1796748209.3681426, "kind": "arm", "moving": true}
+{"t": 1796748210.507537, "kind": "goal", "id": "cf43ebba", "status": "SUCCEEDED"}
+{"t": 1796748210.5381677, "kind": "arm", "moving": false}
+{"t": 1796748212.141335, "kind": "goal", "id": "5377331b", "status": "EXECUTING"}
+{"t": 1796748212.2521706, "kind": "arm", "moving": true}
+{"t": 1796748213.3915334, "kind": "goal", "id": "5377331b", "status": "SUCCEEDED"}
+{"t": 1796748213.4202116, "kind": "arm", "moving": false}
+{"t": 1796748215.0152817, "kind": "goal", "id": "bee9134e", "status": "EXECUTING"}
+{"t": 1796748215.1321876, "kind": "arm", "moving": true}
+{"t": 1796748216.7655368, "kind": "goal", "id": "bee9134e", "status": "SUCCEEDED"}
+{"t": 1796748216.7742019, "kind": "goal", "id": "1a0b7726", "status": "EXECUTING"}
+{"t": 1796748216.800156, "kind": "arm", "moving": false}
+{"t": 1796748216.880176, "kind": "arm", "moving": true}
+{"t": 1796748217.6244128, "kind": "goal", "id": "1a0b7726", "status": "SUCCEEDED"}
+{"t": 1796748217.6421635, "kind": "arm", "moving": false}
+{"t": 1796748219.2450922, "kind": "goal", "id": "bd0a744f", "status": "EXECUTING"}
+{"t": 1796748219.3541873, "kind": "arm", "moving": true}
+{"t": 1796748220.3954077, "kind": "goal", "id": "bd0a744f", "status": "SUCCEEDED"}
+{"t": 1796748220.4262445, "kind": "arm", "moving": false}
+{"t": 1796748222.0128183, "kind": "goal", "id": "257ed744", "status": "EXECUTING"}
+{"t": 1796748222.1201773, "kind": "arm", "moving": true}
+{"t": 1796748223.013014, "kind": "goal", "id": "257ed744", "status": "SUCCEEDED"}
+{"t": 1796748223.054137, "kind": "arm", "moving": false}
+{"t": 1796748224.6965077, "kind": "goal", "id": "ad9f771d", "status": "EXECUTING"}
+{"t": 1796748224.8021564, "kind": "arm", "moving": true}
+{"t": 1796748225.5466535, "kind": "goal", "id": "ad9f771d", "status": "SUCCEEDED"}
+{"t": 1796748225.5821586, "kind": "arm", "moving": false}
+{"t": 1796748227.1724167, "kind": "goal", "id": "fc1e1c96", "status": "EXECUTING"}
+{"t": 1796748227.2801516, "kind": "arm", "moving": true}
+{"t": 1796748228.1725585, "kind": "goal", "id": "fc1e1c96", "status": "SUCCEEDED"}
+{"t": 1796748228.2021523, "kind": "arm", "moving": false}
+{"t": 1796748229.8445194, "kind": "goal", "id": "0e895245", "status": "EXECUTING"}
+{"t": 1796748229.954178, "kind": "arm", "moving": true}
+{"t": 1796748230.9447365, "kind": "goal", "id": "0e895245", "status": "SUCCEEDED"}
+{"t": 1796748230.9921436, "kind": "arm", "moving": false}
+{"t": 1796748232.574554, "kind": "goal", "id": "5a85fa23", "status": "EXECUTING"}
+{"t": 1796748232.6961548, "kind": "arm", "moving": true}
+{"t": 1796748234.6701858, "kind": "arm", "moving": false}
+{"t": 1796748234.6748211, "kind": "goal", "id": "5a85fa23", "status": "SUCCEEDED"}
+{"t": 1796748236.3060744, "kind": "goal", "id": "c8223226", "status": "EXECUTING"}
+{"t": 1796748236.4442425, "kind": "arm", "moving": true}
+{"t": 1796748239.4564517, "kind": "goal", "id": "c8223226", "status": "SUCCEEDED"}
+{"t": 1796748239.4581852, "kind": "arm", "moving": false}
+{"t": 1796748241.099577, "kind": "goal", "id": "72cf599c", "status": "EXECUTING"}
+{"t": 1796748241.220149, "kind": "arm", "moving": true}
+{"t": 1796748243.1998086, "kind": "goal", "id": "72cf599c", "status": "SUCCEEDED"}
+{"t": 1796748243.2281501, "kind": "arm", "moving": false}
+{"t": 1796748244.830936, "kind": "goal", "id": "d609e866", "status": "EXECUTING"}
+{"t": 1796748244.9621804, "kind": "arm", "moving": true}
+{"t": 1796748247.38115, "kind": "goal", "id": "d609e866", "status": "SUCCEEDED"}
+{"t": 1796748247.3941665, "kind": "arm", "moving": false}
+{"t": 1796748249.0153055, "kind": "goal", "id": "7d3c09e4", "status": "EXECUTING"}
+{"t": 1796748249.1321836, "kind": "arm", "moving": true}
+{"t": 1796748250.8654497, "kind": "goal", "id": "7d3c09e4", "status": "SUCCEEDED"}
+{"t": 1796748250.8901384, "kind": "arm", "moving": false}
+{"t": 1796748252.4718337, "kind": "goal", "id": "48f1fcde", "status": "EXECUTING"}
+{"t": 1796748252.6021402, "kind": "arm", "moving": true}
+{"t": 1796748255.172207, "kind": "goal", "id": "48f1fcde", "status": "SUCCEEDED"}
+{"t": 1796748255.1821704, "kind": "arm", "moving": false}
+{"t": 1796748256.7652192, "kind": "goal", "id": "2a750f0e", "status": "EXECUTING"}
+{"t": 1796748256.8822348, "kind": "arm", "moving": true}
+{"t": 1796748258.5154536, "kind": "goal", "id": "2a750f0e", "status": "SUCCEEDED"}
+{"t": 1796748258.54815, "kind": "arm", "moving": false}
+{"t": 1796748285.1374567, "kind": "goal", "id": "298a8e32", "status": "EXECUTING"}
+{"t": 1796748285.3721573, "kind": "arm", "moving": true}
+{"t": 1796748292.6581624, "kind": "arm", "moving": false}
+{"t": 1796748292.7377322, "kind": "goal", "id": "298a8e32", "status": "SUCCEEDED"}
+{"t": 1796748294.3690844, "kind": "goal", "id": "91a994e0", "status": "EXECUTING"}
+{"t": 1796748294.6181455, "kind": "arm", "moving": true}
+{"t": 1796748303.2241964, "kind": "arm", "moving": false}
+{"t": 1796748303.3193574, "kind": "goal", "id": "91a994e0", "status": "SUCCEEDED"}
+{"t": 1796748304.933211, "kind": "goal", "id": "c437b22b", "status": "EXECUTING"}
+{"t": 1796748305.3121405, "kind": "arm", "moving": true}
+{"t": 1796748320.7181644, "kind": "arm", "moving": false}
+{"t": 1796748320.933486, "kind": "goal", "id": "c437b22b", "status": "SUCCEEDED"}
+{"t": 1796748322.5692346, "kind": "goal", "id": "4839f50e", "status": "EXECUTING"}
+{"t": 1796748322.8341513, "kind": "arm", "moving": true}
+{"t": 1796748330.7801604, "kind": "arm", "moving": false}
+{"t": 1796748330.9195356, "kind": "goal", "id": "4839f50e", "status": "SUCCEEDED"}
+{"t": 1796748332.5604, "kind": "goal", "id": "7c57eabe", "status": "EXECUTING"}
+{"t": 1796748333.082185, "kind": "arm", "moving": true}
+{"t": 1796748350.0001395, "kind": "arm", "moving": false}
+{"t": 1796748350.4106996, "kind": "goal", "id": "7c57eabe", "status": "SUCCEEDED"}
+{"t": 1796748352.0379446, "kind": "goal", "id": "6013fa46", "status": "EXECUTING"}
+{"t": 1796748353.002137, "kind": "arm", "moving": true}
+{"t": 1796748386.7881818, "kind": "arm", "moving": false}
+{"t": 1796748387.588357, "kind": "goal", "id": "6013fa46", "status": "SUCCEEDED"}
+{"t": 1796748389.2226183, "kind": "goal", "id": "f5da842a", "status": "EXECUTING"}
+{"t": 1796748389.620144, "kind": "arm", "moving": true}
+{"t": 1796748403.2041755, "kind": "arm", "moving": false}
+{"t": 1796748403.4728477, "kind": "goal", "id": "f5da842a", "status": "SUCCEEDED"}
+{"t": 1796748405.0920265, "kind": "goal", "id": "3c933d63", "status": "EXECUTING"}
+{"t": 1796748405.4341285, "kind": "arm", "moving": true}
+{"t": 1796748418.6861331, "kind": "arm", "moving": false}
+{"t": 1796748418.8923407, "kind": "goal", "id": "3c933d63", "status": "SUCCEEDED"}
+{"t": 1796748420.5511906, "kind": "goal", "id": "b52c6407", "status": "EXECUTING"}
+{"t": 1796748420.750137, "kind": "arm", "moving": true}
+{"t": 1796748426.634274, "kind": "arm", "moving": false}
+{"t": 1796748426.7015266, "kind": "goal", "id": "b52c6407", "status": "SUCCEEDED"}
+{"t": 1796748428.3204722, "kind": "goal", "id": "32a56573", "status": "EXECUTING"}
+{"t": 1796748428.7421424, "kind": "arm", "moving": true}
+{"t": 1796748441.6661618, "kind": "arm", "moving": false}
+{"t": 1796748441.920864, "kind": "goal", "id": "32a56573", "status": "SUCCEEDED"}
+{"t": 1796748443.5260084, "kind": "goal", "id": "728ff522", "status": "EXECUTING"}
+{"t": 1796748443.936154, "kind": "arm", "moving": true}
+{"t": 1796748459.914215, "kind": "arm", "moving": false}
+{"t": 1796748460.1763382, "kind": "goal", "id": "728ff522", "status": "SUCCEEDED"}
+{"t": 1796748461.8644176, "kind": "goal", "id": "a3f59623", "status": "EXECUTING"}
+{"t": 1796748462.302155, "kind": "arm", "moving": true}
+{"t": 1796748477.1281688, "kind": "arm", "moving": false}
+{"t": 1796748477.414734, "kind": "goal", "id": "a3f59623", "status": "SUCCEEDED"}
+{"t": 1796748479.0417302, "kind": "goal", "id": "37b5d84b", "status": "EXECUTING"}
+{"t": 1796748479.2361846, "kind": "arm", "moving": true}
+{"t": 1796748485.1561625, "kind": "arm", "moving": false}
+{"t": 1796748485.1919951, "kind": "goal", "id": "37b5d84b", "status": "SUCCEEDED"}
+{"t": 1796748486.8080626, "kind": "goal", "id": "65244ea2", "status": "EXECUTING"}
+{"t": 1796748487.3701694, "kind": "arm", "moving": true}
+{"t": 1796748505.742145, "kind": "arm", "moving": false}
+{"t": 1796748506.1582904, "kind": "goal", "id": "65244ea2", "status": "SUCCEEDED"}
+{"t": 1796748506.174288, "kind": "goal", "id": "adf69f6b", "status": "EXECUTING"}
+{"t": 1796748506.796161, "kind": "arm", "moving": true}
+{"t": 1796748528.7802393, "kind": "arm", "moving": false}
+{"t": 1796748529.2745237, "kind": "goal", "id": "adf69f6b", "status": "SUCCEEDED"}
+{"t": 1796748530.887274, "kind": "goal", "id": "427098b5", "status": "EXECUTING"}
+{"t": 1796748531.2201498, "kind": "arm", "moving": true}
+{"t": 1796748541.9801471, "kind": "arm", "moving": false}
+{"t": 1796748542.187549, "kind": "goal", "id": "427098b5", "status": "SUCCEEDED"}
+{"t": 1796748543.8161151, "kind": "goal", "id": "81d0ef93", "status": "EXECUTING"}
+{"t": 1796748544.0722106, "kind": "arm", "moving": true}
+{"t": 1796748553.2061427, "kind": "arm", "moving": false}
+{"t": 1796748553.316412, "kind": "goal", "id": "81d0ef93", "status": "SUCCEEDED"}
+{"t": 1796748554.9520497, "kind": "goal", "id": "dedd70c3", "status": "EXECUTING"}
+{"t": 1796748555.1301584, "kind": "arm", "moving": true}
+{"t": 1796748560.1302547, "kind": "arm", "moving": false}
+{"t": 1796748560.1523316, "kind": "goal", "id": "dedd70c3", "status": "SUCCEEDED"}
+{"t": 1796748561.784482, "kind": "goal", "id": "e58144bf", "status": "EXECUTING"}
+{"t": 1796748562.1301954, "kind": "arm", "moving": true}
+{"t": 1796748572.2341516, "kind": "arm", "moving": false}
+{"t": 1796748572.4346685, "kind": "goal", "id": "e58144bf", "status": "SUCCEEDED"}
+{"t": 1796748574.0454917, "kind": "goal", "id": "263bfd4d", "status": "EXECUTING"}
+{"t": 1796748574.2761683, "kind": "arm", "moving": true}
+{"t": 1796748580.7401764, "kind": "arm", "moving": false}
+{"t": 1796748580.845722, "kind": "goal", "id": "263bfd4d", "status": "SUCCEEDED"}
+{"t": 1796748582.494135, "kind": "goal", "id": "d158944f", "status": "EXECUTING"}
+{"t": 1796748582.884163, "kind": "arm", "moving": true}
+{"t": 1796748594.7041428, "kind": "arm", "moving": false}
+{"t": 1796748594.9444141, "kind": "goal", "id": "d158944f", "status": "SUCCEEDED"}
+{"t": 1796748596.5499475, "kind": "goal", "id": "f7ccc2c6", "status": "EXECUTING"}
+{"t": 1796748596.8661306, "kind": "arm", "moving": true}
+{"t": 1796748609.1261346, "kind": "arm", "moving": false}
+{"t": 1796748609.3002763, "kind": "goal", "id": "f7ccc2c6", "status": "SUCCEEDED"}
+{"t": 1796748610.9167762, "kind": "goal", "id": "24134dab", "status": "EXECUTING"}
+{"t": 1796748611.2501676, "kind": "arm", "moving": true}
+{"t": 1796748624.2081544, "kind": "arm", "moving": false}
+{"t": 1796748624.41704, "kind": "goal", "id": "24134dab", "status": "SUCCEEDED"}
+{"t": 1796748626.0585177, "kind": "goal", "id": "37226ca4", "status": "EXECUTING"}
+{"t": 1796748626.3921423, "kind": "arm", "moving": true}
+{"t": 1796748639.334233, "kind": "arm", "moving": false}
+{"t": 1796748639.508729, "kind": "goal", "id": "37226ca4", "status": "SUCCEEDED"}
+{"t": 1796748641.187074, "kind": "goal", "id": "0129acb3", "status": "EXECUTING"}
+{"t": 1796748641.5001554, "kind": "arm", "moving": true}
+{"t": 1796748653.5301404, "kind": "arm", "moving": false}
+{"t": 1796748653.6874416, "kind": "goal", "id": "0129acb3", "status": "SUCCEEDED"}
+{"t": 1796748655.3458962, "kind": "goal", "id": "3c4e0703", "status": "EXECUTING"}
+{"t": 1796748655.842149, "kind": "arm", "moving": true}
+{"t": 1796748673.7101822, "kind": "arm", "moving": false}
+{"t": 1796748674.0460873, "kind": "goal", "id": "3c4e0703", "status": "SUCCEEDED"}
+{"t": 1796748675.6999755, "kind": "goal", "id": "7a9f7012", "status": "EXECUTING"}
+{"t": 1796748675.9881454, "kind": "arm", "moving": true}
+{"t": 1796748686.5081487, "kind": "arm", "moving": false}
+{"t": 1796748686.6503506, "kind": "goal", "id": "7a9f7012", "status": "SUCCEEDED"}
+{"t": 1796748688.2740192, "kind": "goal", "id": "5f5263dd", "status": "EXECUTING"}
+{"t": 1796748688.8881762, "kind": "arm", "moving": true}
+{"t": 1796748709.3461432, "kind": "arm", "moving": false}
+{"t": 1796748709.8245528, "kind": "goal", "id": "5f5263dd", "status": "SUCCEEDED"}
+{"t": 1796748711.4394171, "kind": "goal", "id": "6aaa9ffe", "status": "EXECUTING"}
+{"t": 1796748711.810232, "kind": "arm", "moving": true}
+{"t": 1796748724.4141512, "kind": "arm", "moving": false}
+{"t": 1796748724.6396403, "kind": "goal", "id": "6aaa9ffe", "status": "SUCCEEDED"}
+{"t": 1796748726.2487237, "kind": "goal", "id": "c2576290", "status": "EXECUTING"}
+{"t": 1796748726.508171, "kind": "arm", "moving": true}
+{"t": 1796748733.282163, "kind": "arm", "moving": false}
+{"t": 1796748733.398943, "kind": "goal", "id": "c2576290", "status": "SUCCEEDED"}
+{"t": 1796748735.055085, "kind": "goal", "id": "1c921298", "status": "EXECUTING"}
+{"t": 1796748735.5461435, "kind": "arm", "moving": true}
+{"t": 1796748756.71817, "kind": "arm", "moving": false}
+{"t": 1796748757.0553706, "kind": "goal", "id": "1c921298", "status": "SUCCEEDED"}
+{"t": 1796748757.0716183, "kind": "goal", "id": "7e088cb8", "status": "EXECUTING"}
+{"t": 1796748757.522152, "kind": "arm", "moving": true}
+{"t": 1796748776.5421457, "kind": "arm", "moving": false}
+{"t": 1796748776.8719015, "kind": "goal", "id": "7e088cb8", "status": "SUCCEEDED"}
+{"t": 1796748778.507008, "kind": "goal", "id": "4485a6c9", "status": "EXECUTING"}
+{"t": 1796748779.1961367, "kind": "arm", "moving": true}
+{"t": 1796748802.6281624, "kind": "arm", "moving": false}
+{"t": 1796748803.2073243, "kind": "goal", "id": "4485a6c9", "status": "SUCCEEDED"}
+{"t": 1796748804.847327, "kind": "goal", "id": "f79305b4", "status": "EXECUTING"}
+{"t": 1796748805.1861525, "kind": "arm", "moving": true}
+{"t": 1796748818.5681884, "kind": "arm", "moving": false}
+{"t": 1796748818.747488, "kind": "goal", "id": "f79305b4", "status": "SUCCEEDED"}
+{"t": 1796748820.3703446, "kind": "goal", "id": "c312b136", "status": "EXECUTING"}
+{"t": 1796748820.7001812, "kind": "arm", "moving": true}
+{"t": 1796748833.3441813, "kind": "arm", "moving": false}
+{"t": 1796748833.5206513, "kind": "goal", "id": "c312b136", "status": "SUCCEEDED"}
+{"t": 1796748835.1322918, "kind": "goal", "id": "f3b2edcc", "status": "EXECUTING"}
+{"t": 1796748835.506182, "kind": "arm", "moving": true}
+{"t": 1796748850.5821798, "kind": "arm", "moving": false}
+{"t": 1796748850.8325677, "kind": "goal", "id": "f3b2edcc", "status": "SUCCEEDED"}
+{"t": 1796748852.470509, "kind": "goal", "id": "384dde6f", "status": "EXECUTING"}
+{"t": 1796748852.8581543, "kind": "arm", "moving": true}
+{"t": 1796748866.108145, "kind": "arm", "moving": false}
+{"t": 1796748866.3707523, "kind": "goal", "id": "384dde6f", "status": "SUCCEEDED"}
+{"t": 1796748868.0485477, "kind": "goal", "id": "9d0351f0", "status": "EXECUTING"}
+{"t": 1796748868.4461515, "kind": "arm", "moving": true}
+{"t": 1796748880.4061847, "kind": "arm", "moving": false}
+{"t": 1796748880.6487858, "kind": "goal", "id": "9d0351f0", "status": "SUCCEEDED"}
+{"t": 1796748882.2952833, "kind": "goal", "id": "3bc791d3", "status": "EXECUTING"}
+{"t": 1796748882.604137, "kind": "arm", "moving": true}
+{"t": 1796748894.294288, "kind": "arm", "moving": false}
+{"t": 1796748894.445399, "kind": "goal", "id": "3bc791d3", "status": "SUCCEEDED"}
+{"t": 1796748896.0720563, "kind": "goal", "id": "4f44c0ef", "status": "EXECUTING"}
+{"t": 1796748896.6161413, "kind": "arm", "moving": true}
+{"t": 1796748915.3021562, "kind": "arm", "moving": false}
+{"t": 1796748915.722314, "kind": "goal", "id": "4f44c0ef", "status": "SUCCEEDED"}
+{"t": 1796748917.339998, "kind": "goal", "id": "49e70be2", "status": "EXECUTING"}
+{"t": 1796748917.8021522, "kind": "arm", "moving": true}
+{"t": 1796748932.460236, "kind": "arm", "moving": false}
+{"t": 1796748932.7901688, "kind": "goal", "id": "49e70be2", "status": "SUCCEEDED"}
+{"t": 1796748934.4229548, "kind": "goal", "id": "1d4fa9d4", "status": "EXECUTING"}
+{"t": 1796748934.772209, "kind": "arm", "moving": true}
+{"t": 1796748948.6501768, "kind": "arm", "moving": false}
+{"t": 1796748948.8731377, "kind": "goal", "id": "1d4fa9d4", "status": "SUCCEEDED"}
+{"t": 1796748948.888997, "kind": "goal", "id": "921ae219", "status": "EXECUTING"}
+{"t": 1796748949.5301864, "kind": "arm", "moving": true}
+{"t": 1796748972.7301316, "kind": "arm", "moving": false}
+{"t": 1796748973.2392468, "kind": "goal", "id": "921ae219", "status": "SUCCEEDED"}
+{"t": 1796748974.8562202, "kind": "goal", "id": "7497fd05", "status": "EXECUTING"}
+{"t": 1796748975.054167, "kind": "arm", "moving": true}
+{"t": 1796748981.0041995, "kind": "arm", "moving": false}
+{"t": 1796748981.056609, "kind": "goal", "id": "7497fd05", "status": "SUCCEEDED"}
+{"t": 1796748982.7086468, "kind": "goal", "id": "ddc1a27b", "status": "EXECUTING"}
+{"t": 1796748983.5361466, "kind": "arm", "moving": true}
+{"t": 1796749016.5681329, "kind": "arm", "moving": false}
+{"t": 1796749017.258868, "kind": "goal", "id": "ddc1a27b", "status": "SUCCEEDED"}
+{"t": 1796749018.8992379, "kind": "goal", "id": "d8148d4e", "status": "EXECUTING"}
+{"t": 1796749019.6322112, "kind": "arm", "moving": true}
+{"t": 1796749044.5241642, "kind": "arm", "moving": false}
+{"t": 1796749045.099455, "kind": "goal", "id": "d8148d4e", "status": "SUCCEEDED"}
+{"t": 1796749046.716127, "kind": "goal", "id": "4c89a753", "status": "EXECUTING"}
+{"t": 1796749047.2701495, "kind": "arm", "moving": true}
+{"t": 1796749066.5281904, "kind": "arm", "moving": false}
+{"t": 1796749066.9663486, "kind": "goal", "id": "4c89a753", "status": "SUCCEEDED"}
+{"t": 1796749135.0283792, "kind": "program_running", "running": false}
+{"t": 1796749135.2530031, "kind": "controller", "name": "scaled_joint_trajectory_controller", "state": "inactive"}
+{"t": 1796749246.378316, "kind": "program_running", "running": true}
+{"t": 1796749246.5010355, "kind": "controller", "name": "scaled_joint_trajectory_controller", "state": "active"}
+{"t": 1796749250.3210895, "kind": "goal", "id": "02a33ed1", "status": "EXECUTING"}
+{"t": 1796749250.4641583, "kind": "arm", "moving": true}
+{"t": 1796749253.3217597, "kind": "goal", "id": "02a33ed1", "status": "SUCCEEDED"}
+{"t": 1796749253.3441324, "kind": "arm", "moving": false}
+{"t": 1796749255.2533464, "kind": "goal", "id": "cc935e5c", "status": "EXECUTING"}
+{"t": 1796749255.3961356, "kind": "arm", "moving": true}
+{"t": 1796749258.276145, "kind": "arm", "moving": false}
+{"t": 1796749258.3035924, "kind": "goal", "id": "cc935e5c", "status": "SUCCEEDED"}
+{"t": 1796749273.122444, "kind": "goal", "id": "99b91929", "status": "EXECUTING"}
+{"t": 1796749273.1961453, "kind": "arm", "moving": true}
+{"t": 1796749278.1727772, "kind": "goal", "id": "99b91929", "status": "SUCCEEDED"}
+{"t": 1796749278.2221365, "kind": "arm", "moving": false}
+{"t": 1796749280.0969708, "kind": "goal", "id": "dbac995e", "status": "EXECUTING"}
+{"t": 1796749280.1721523, "kind": "arm", "moving": true}
+{"t": 1796749285.3471215, "kind": "goal", "id": "dbac995e", "status": "SUCCEEDED"}
+{"t": 1796749285.4001946, "kind": "arm", "moving": false}
+{"t": 1796749287.2765043, "kind": "goal", "id": "97ee749f", "status": "EXECUTING"}
+{"t": 1796749287.3521333, "kind": "arm", "moving": true}
+{"t": 1796749292.326813, "kind": "goal", "id": "97ee749f", "status": "SUCCEEDED"}
+{"t": 1796749292.412141, "kind": "arm", "moving": false}
+{"t": 1796749294.2422144, "kind": "goal", "id": "b4b5e63b", "status": "EXECUTING"}
+{"t": 1796749294.3141534, "kind": "arm", "moving": true}
+{"t": 1796749299.2923994, "kind": "goal", "id": "b4b5e63b", "status": "SUCCEEDED"}
+{"t": 1796749299.3941875, "kind": "arm", "moving": false}
+{"t": 1796749301.233112, "kind": "goal", "id": "21cac7da", "status": "EXECUTING"}
+{"t": 1796749301.3081622, "kind": "arm", "moving": true}
+{"t": 1796749302.5583193, "kind": "safety_mode", "mode": 3}
+{"t": 1796749302.5903099, "kind": "program_running", "running": false}
+{"t": 1796749302.6271336, "kind": "controller", "name": "scaled_joint_trajectory_controller", "state": "inactive"}
+{"t": 1796749302.6333358, "kind": "goal", "id": "21cac7da", "status": "ABORTED"}
+{"t": 1796749302.6362085, "kind": "arm", "moving": false}
+{"t": 1796749327.6922603, "kind": "safety_mode", "mode": 1}
+{"t": 1796749340.7843256, "kind": "program_running", "running": true}
+{"t": 1796749340.792285, "kind": "safety_mode", "mode": 3}
+{"t": 1796749340.7962487, "kind": "program_running", "running": false}
+{"t": 1796749345.2129602, "kind": "controller", "name": "scaled_joint_trajectory_controller", "state": "active"}
+{"t": 1796749345.786352, "kind": "goal", "id": "8da49889", "status": "EXECUTING"}
+{"t": 1796749367.1983192, "kind": "safety_mode", "mode": 1}
+{"t": 1796749370.540169, "kind": "program_running", "running": true}
+{"t": 1796749370.5981414, "kind": "arm", "moving": true}
+{"t": 1796749373.986619, "kind": "goal", "id": "8da49889", "status": "SUCCEEDED"}
+{"t": 1796749374.138134, "kind": "arm", "moving": false}
+{"t": 1796749375.4363616, "kind": "goal", "id": "486a49ff", "status": "EXECUTING"}
+{"t": 1796749375.5821354, "kind": "arm", "moving": true}
+{"t": 1796749378.4601421, "kind": "arm", "moving": false}
+{"t": 1796749378.4868457, "kind": "goal", "id": "486a49ff", "status": "SUCCEEDED"}
+{"t": 1796749404.7164109, "kind": "goal", "id": "fe776504", "status": "EXECUTING"}
+{"t": 1796749404.7921686, "kind": "arm", "moving": true}
+{"t": 1796749409.766423, "kind": "goal", "id": "fe776504", "status": "SUCCEEDED"}
+{"t": 1796749409.816199, "kind": "arm", "moving": false}
+{"t": 1796749411.701886, "kind": "goal", "id": "544c2307", "status": "EXECUTING"}
+{"t": 1796749411.7741401, "kind": "arm", "moving": true}
+{"t": 1796749415.9520614, "kind": "goal", "id": "544c2307", "status": "SUCCEEDED"}
+{"t": 1796749416.0921326, "kind": "arm", "moving": false}
+{"t": 1796749417.8707476, "kind": "goal", "id": "4c8dbf8d", "status": "EXECUTING"}
+{"t": 1796749417.9481661, "kind": "arm", "moving": true}
+{"t": 1796749422.92097, "kind": "goal", "id": "4c8dbf8d", "status": "SUCCEEDED"}
+{"t": 1796749422.9601805, "kind": "arm", "moving": false}
+{"t": 1796749424.831797, "kind": "goal", "id": "be097a15", "status": "EXECUTING"}
+{"t": 1796749424.9041333, "kind": "arm", "moving": true}
+{"t": 1796749428.881974, "kind": "goal", "id": "be097a15", "status": "SUCCEEDED"}
+{"t": 1796749428.9741392, "kind": "arm", "moving": false}
+{"t": 1796749430.820943, "kind": "goal", "id": "e2d52a5a", "status": "EXECUTING"}
+{"t": 1796749430.8941953, "kind": "arm", "moving": true}
+{"t": 1796749435.8713095, "kind": "goal", "id": "e2d52a5a", "status": "SUCCEEDED"}
+{"t": 1796749435.9661865, "kind": "arm", "moving": false}
+{"t": 1796749437.786625, "kind": "goal", "id": "c9085a11", "status": "EXECUTING"}
+{"t": 1796749437.8561509, "kind": "arm", "moving": true}
+{"t": 1796749441.8368669, "kind": "goal", "id": "c9085a11", "status": "SUCCEEDED"}
+{"t": 1796749441.9461622, "kind": "arm", "moving": false}
+{"t": 1796749443.7309425, "kind": "goal", "id": "99c9add5", "status": "EXECUTING"}
+{"t": 1796749443.8041751, "kind": "arm", "moving": true}
+{"t": 1796749448.8311605, "kind": "goal", "id": "99c9add5", "status": "SUCCEEDED"}
+{"t": 1796749448.9481802, "kind": "arm", "moving": false}
+{"t": 1796749450.7569485, "kind": "goal", "id": "bbb65a44", "status": "EXECUTING"}
+{"t": 1796749450.8261492, "kind": "arm", "moving": true}
+{"t": 1796749455.307176, "kind": "goal", "id": "bbb65a44", "status": "SUCCEEDED"}
+{"t": 1796749455.4361482, "kind": "arm", "moving": false}
+{"t": 1796749457.226157, "kind": "goal", "id": "2a74c959", "status": "EXECUTING"}
+{"t": 1796749457.2981446, "kind": "arm", "moving": true}
+{"t": 1796749462.226366, "kind": "goal", "id": "2a74c959", "status": "SUCCEEDED"}
+{"t": 1796749462.3621597, "kind": "arm", "moving": false}
+{"t": 1796749464.1646516, "kind": "goal", "id": "558f62fb", "status": "EXECUTING"}
+{"t": 1796749464.23618, "kind": "arm", "moving": true}
+{"t": 1796749468.1648295, "kind": "goal", "id": "558f62fb", "status": "SUCCEEDED"}
+{"t": 1796749468.3201494, "kind": "arm", "moving": false}
+{"t": 1796749470.0790684, "kind": "goal", "id": "dc14e346", "status": "EXECUTING"}
+{"t": 1796749470.1561396, "kind": "arm", "moving": true}
+{"t": 1796749475.1292944, "kind": "goal", "id": "dc14e346", "status": "SUCCEEDED"}
+{"t": 1796749475.1682642, "kind": "arm", "moving": false}
+{"t": 1796749477.03516, "kind": "goal", "id": "94541ce5", "status": "EXECUTING"}
+{"t": 1796749477.1081653, "kind": "arm", "moving": true}
+{"t": 1796749481.0854428, "kind": "goal", "id": "94541ce5", "status": "SUCCEEDED"}
+{"t": 1796749481.180214, "kind": "arm", "moving": false}
+{"t": 1796749483.0020943, "kind": "goal", "id": "8f56a044", "status": "EXECUTING"}
+{"t": 1796749483.0781395, "kind": "arm", "moving": true}
+{"t": 1796749488.0023642, "kind": "goal", "id": "8f56a044", "status": "SUCCEEDED"}
+{"t": 1796749488.0901365, "kind": "arm", "moving": false}
+{"t": 1796749489.941204, "kind": "goal", "id": "db4050d5", "status": "EXECUTING"}
+{"t": 1796749490.0141475, "kind": "arm", "moving": true}
+{"t": 1796749493.9914029, "kind": "goal", "id": "db4050d5", "status": "SUCCEEDED"}
+{"t": 1796749494.086136, "kind": "arm", "moving": false}
+{"t": 1796749495.933499, "kind": "goal", "id": "118efb30", "status": "EXECUTING"}
+{"t": 1796749496.008135, "kind": "arm", "moving": true}
+{"t": 1796749501.033574, "kind": "goal", "id": "118efb30", "status": "SUCCEEDED"}
+{"t": 1796749501.1622, "kind": "arm", "moving": false}
+{"t": 1796749502.9515378, "kind": "goal", "id": "52b3c014", "status": "EXECUTING"}
+{"t": 1796749503.0221803, "kind": "arm", "moving": true}
+{"t": 1796749507.351768, "kind": "goal", "id": "52b3c014", "status": "SUCCEEDED"}
+{"t": 1796749507.488148, "kind": "arm", "moving": false}
+{"t": 1796749581.2497447, "kind": "goal", "id": "2ec4429d", "status": "EXECUTING"}
+{"t": 1796749581.324134, "kind": "arm", "moving": true}
+{"t": 1796749586.2999883, "kind": "goal", "id": "2ec4429d", "status": "SUCCEEDED"}
+{"t": 1796749586.3481522, "kind": "arm", "moving": false}
+{"t": 1796749588.2273872, "kind": "goal", "id": "20b7a503", "status": "EXECUTING"}
+{"t": 1796749588.3001404, "kind": "arm", "moving": true}
+{"t": 1796749592.4776466, "kind": "goal", "id": "20b7a503", "status": "SUCCEEDED"}
+{"t": 1796749592.618184, "kind": "arm", "moving": false}
+{"t": 1796749594.4165888, "kind": "goal", "id": "e1bc26ac", "status": "EXECUTING"}
+{"t": 1796749594.4941518, "kind": "arm", "moving": true}
+{"t": 1796749599.4669545, "kind": "goal", "id": "e1bc26ac", "status": "SUCCEEDED"}
+{"t": 1796749599.5081866, "kind": "arm", "moving": false}
+{"t": 1796749601.363325, "kind": "goal", "id": "64c1d6ce", "status": "EXECUTING"}
+{"t": 1796749601.4361432, "kind": "arm", "moving": true}
+{"t": 1796749605.4135153, "kind": "goal", "id": "64c1d6ce", "status": "SUCCEEDED"}
+{"t": 1796749605.5041802, "kind": "arm", "moving": false}
+{"t": 1796749607.3423767, "kind": "goal", "id": "406887f6", "status": "EXECUTING"}
+{"t": 1796749607.4161794, "kind": "arm", "moving": true}
+{"t": 1796749612.392575, "kind": "goal", "id": "406887f6", "status": "SUCCEEDED"}
+{"t": 1796749612.48614, "kind": "arm", "moving": false}
+{"t": 1796749614.3234413, "kind": "goal", "id": "f28f7953", "status": "EXECUTING"}
+{"t": 1796749614.3921895, "kind": "arm", "moving": true}
+{"t": 1796749618.3736045, "kind": "goal", "id": "f28f7953", "status": "SUCCEEDED"}
+{"t": 1796749618.4801807, "kind": "arm", "moving": false}
+{"t": 1796749620.2586753, "kind": "goal", "id": "0031865e", "status": "EXECUTING"}
+{"t": 1796749620.3321702, "kind": "arm", "moving": true}
+{"t": 1796749625.3587487, "kind": "goal", "id": "0031865e", "status": "SUCCEEDED"}
+{"t": 1796749625.4761283, "kind": "arm", "moving": false}
+{"t": 1796749627.2788062, "kind": "goal", "id": "a11b8283", "status": "EXECUTING"}
+{"t": 1796749627.35016, "kind": "arm", "moving": true}
+{"t": 1796749631.8289666, "kind": "goal", "id": "a11b8283", "status": "SUCCEEDED"}
+{"t": 1796749631.9581754, "kind": "arm", "moving": false}
+{"t": 1796749633.7446094, "kind": "goal", "id": "a0e9be43", "status": "EXECUTING"}
+{"t": 1796749633.8181722, "kind": "arm", "moving": true}
+{"t": 1796749638.7948256, "kind": "goal", "id": "a0e9be43", "status": "SUCCEEDED"}
+{"t": 1796749638.8821726, "kind": "arm", "moving": false}
+{"t": 1796749640.6923993, "kind": "goal", "id": "56c90457", "status": "EXECUTING"}
+{"t": 1796749640.7641463, "kind": "arm", "moving": true}
+{"t": 1796749644.6926131, "kind": "goal", "id": "56c90457", "status": "SUCCEEDED"}
+{"t": 1796749644.8481798, "kind": "arm", "moving": false}
+{"t": 1796749646.6245525, "kind": "goal", "id": "26541a5a", "status": "EXECUTING"}
+{"t": 1796749646.7021465, "kind": "arm", "moving": true}
+{"t": 1796749651.624785, "kind": "goal", "id": "26541a5a", "status": "SUCCEEDED"}
+{"t": 1796749651.7161646, "kind": "arm", "moving": false}
+{"t": 1796749653.559961, "kind": "goal", "id": "2211ec55", "status": "EXECUTING"}
+{"t": 1796749653.6322007, "kind": "arm", "moving": true}
+{"t": 1796749657.6102347, "kind": "goal", "id": "2211ec55", "status": "SUCCEEDED"}
+{"t": 1796749657.7041721, "kind": "arm", "moving": false}
+{"t": 1796749659.524094, "kind": "goal", "id": "73ebc937", "status": "EXECUTING"}
+{"t": 1796749659.5981772, "kind": "arm", "moving": true}
+{"t": 1796749664.524537, "kind": "goal", "id": "73ebc937", "status": "SUCCEEDED"}
+{"t": 1796749664.6121523, "kind": "arm", "moving": false}
+{"t": 1796749666.4355054, "kind": "goal", "id": "2c99fa28", "status": "EXECUTING"}
+{"t": 1796749666.508141, "kind": "arm", "moving": true}
+{"t": 1796749670.4857621, "kind": "goal", "id": "2c99fa28", "status": "SUCCEEDED"}
+{"t": 1796749670.5821743, "kind": "arm", "moving": false}
+{"t": 1796749672.3925805, "kind": "goal", "id": "a85e8cc4", "status": "EXECUTING"}
+{"t": 1796749672.4682178, "kind": "arm", "moving": true}
+{"t": 1796749677.4927905, "kind": "goal", "id": "a85e8cc4", "status": "SUCCEEDED"}
+{"t": 1796749677.6241448, "kind": "arm", "moving": false}
+{"t": 1796749679.4121962, "kind": "goal", "id": "dada12dc", "status": "EXECUTING"}
+{"t": 1796749679.4841573, "kind": "arm", "moving": true}
+{"t": 1796749683.8123798, "kind": "goal", "id": "dada12dc", "status": "SUCCEEDED"}
+{"t": 1796749683.9481785, "kind": "arm", "moving": false}
+{"t": 1796752026.4438467, "kind": "goal", "id": "c77e9d9b", "status": "EXECUTING"}
+{"t": 1796752026.518133, "kind": "arm", "moving": true}
+{"t": 1796752031.494091, "kind": "goal", "id": "c77e9d9b", "status": "SUCCEEDED"}
+{"t": 1796752031.5441236, "kind": "arm", "moving": false}
+{"t": 1796752033.3944712, "kind": "goal", "id": "909dabf5", "status": "EXECUTING"}
+{"t": 1796752033.4681334, "kind": "arm", "moving": true}
+{"t": 1796752037.6446595, "kind": "goal", "id": "909dabf5", "status": "SUCCEEDED"}
+{"t": 1796752037.7861345, "kind": "arm", "moving": false}
+{"t": 1796752039.5212934, "kind": "goal", "id": "9c487dff", "status": "EXECUTING"}
+{"t": 1796752039.5981476, "kind": "arm", "moving": true}
+{"t": 1796752044.5714326, "kind": "goal", "id": "9c487dff", "status": "SUCCEEDED"}
+{"t": 1796752044.6101658, "kind": "arm", "moving": false}
+{"t": 1796752046.4718595, "kind": "goal", "id": "2a250526", "status": "EXECUTING"}
+{"t": 1796752046.5441723, "kind": "arm", "moving": true}
+{"t": 1796752050.522032, "kind": "goal", "id": "2a250526", "status": "SUCCEEDED"}
+{"t": 1796752050.6141675, "kind": "arm", "moving": false}
+{"t": 1796752052.3977807, "kind": "goal", "id": "dabcfc80", "status": "EXECUTING"}
+{"t": 1796752052.4701731, "kind": "arm", "moving": true}
+{"t": 1796752057.4479856, "kind": "goal", "id": "dabcfc80", "status": "SUCCEEDED"}
+{"t": 1796752057.5421784, "kind": "arm", "moving": false}
+{"t": 1796752059.3416111, "kind": "goal", "id": "89ee06d4", "status": "EXECUTING"}
+{"t": 1796752059.410181, "kind": "arm", "moving": true}
+{"t": 1796752063.3917735, "kind": "goal", "id": "89ee06d4", "status": "SUCCEEDED"}
+{"t": 1796752063.4981802, "kind": "arm", "moving": false}
+{"t": 1796752065.282139, "kind": "goal", "id": "83f558f3", "status": "EXECUTING"}
+{"t": 1796752065.3541422, "kind": "arm", "moving": true}
+{"t": 1796752070.3824189, "kind": "goal", "id": "83f558f3", "status": "SUCCEEDED"}
+{"t": 1796752070.4981353, "kind": "arm", "moving": false}
+{"t": 1796752072.2909598, "kind": "goal", "id": "a5d20d9f", "status": "EXECUTING"}
+{"t": 1796752072.3601472, "kind": "arm", "moving": true}
+{"t": 1796752076.8411174, "kind": "goal", "id": "a5d20d9f", "status": "SUCCEEDED"}
+{"t": 1796752076.9701276, "kind": "arm", "moving": false}
+{"t": 1796752078.7300274, "kind": "goal", "id": "78d6fde3", "status": "EXECUTING"}
+{"t": 1796752078.8041334, "kind": "arm", "moving": true}
+{"t": 1796752083.7803142, "kind": "goal", "id": "78d6fde3", "status": "SUCCEEDED"}
+{"t": 1796752083.8661363, "kind": "arm", "moving": false}
+{"t": 1796752085.6922266, "kind": "goal", "id": "0eb0f121", "status": "EXECUTING"}
+{"t": 1796752085.7641373, "kind": "arm", "moving": true}
+{"t": 1796752089.6924093, "kind": "goal", "id": "0eb0f121", "status": "SUCCEEDED"}
+{"t": 1796752089.8461654, "kind": "arm", "moving": false}
+{"t": 1796752091.5738852, "kind": "goal", "id": "58418760", "status": "EXECUTING"}
+{"t": 1796752091.652167, "kind": "arm", "moving": true}
+{"t": 1796752096.6240783, "kind": "goal", "id": "58418760", "status": "SUCCEEDED"}
+{"t": 1796752096.6621373, "kind": "arm", "moving": false}
+{"t": 1796752098.510369, "kind": "goal", "id": "2aa58776", "status": "EXECUTING"}
+{"t": 1796752098.5861473, "kind": "arm", "moving": true}
+{"t": 1796752102.5104492, "kind": "goal", "id": "2aa58776", "status": "SUCCEEDED"}
+{"t": 1796752102.6562045, "kind": "arm", "moving": false}
+{"t": 1796752104.374991, "kind": "goal", "id": "57ebee09", "status": "EXECUTING"}
+{"t": 1796752104.4521637, "kind": "arm", "moving": true}
+{"t": 1796752109.4251518, "kind": "goal", "id": "57ebee09", "status": "SUCCEEDED"}
+{"t": 1796752109.4661317, "kind": "arm", "moving": false}
+{"t": 1796752111.3173525, "kind": "goal", "id": "8326a787", "status": "EXECUTING"}
+{"t": 1796752111.39014, "kind": "arm", "moving": true}
+{"t": 1796752115.3674827, "kind": "goal", "id": "8326a787", "status": "SUCCEEDED"}
+{"t": 1796752115.4641209, "kind": "arm", "moving": false}
+{"t": 1796752117.23643, "kind": "goal", "id": "b360650c", "status": "EXECUTING"}
+{"t": 1796752117.312159, "kind": "arm", "moving": true}
+{"t": 1796752122.3366292, "kind": "goal", "id": "b360650c", "status": "SUCCEEDED"}
+{"t": 1796752122.4681582, "kind": "arm", "moving": false}
+{"t": 1796752124.2282283, "kind": "goal", "id": "1b391f46", "status": "EXECUTING"}
+{"t": 1796752124.3001394, "kind": "arm", "moving": true}
+{"t": 1796752128.6283948, "kind": "goal", "id": "1b391f46", "status": "SUCCEEDED"}
+{"t": 1796752128.7621455, "kind": "arm", "moving": false}

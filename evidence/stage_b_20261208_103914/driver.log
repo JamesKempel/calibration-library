@@ -1,0 +1,497 @@
+[INFO] [launch]: All log files can be found below /tmp/.ros/log/2026-12-08-16-41-38-493265-0bb4ac2a9294-1
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [dashboard_client-2]: process started with pid [20]
+[INFO] [controller_stopper_node-4]: process started with pid [22]
+[INFO] [ros2_control_node-1]: process started with pid [19]
+[INFO] [robot_state_helper-3]: process started with pid [21]
+[INFO] [urscript_interface-5]: process started with pid [23]
+[INFO] [robot_state_publisher-6]: process started with pid [24]
+[INFO] [trajectory_until_node-7]: process started with pid [25]
+[INFO] [spawner-8]: process started with pid [26]
+[INFO] [spawner-9]: process started with pid [27]
+[dashboard_client-2] [0m[INFO] [1796748098.735736430] [UR_Client_Library:]: Starting primary client pipeline[0m
+[urscript_interface-5] [INFO] [1796748098.736357079] [UR_Client_Library:]: Starting primary client pipeline
+[controller_stopper_node-4] [0m[INFO] [1796748098.736460633] [Controller stopper]: Waiting for switch controller service to come up on controller_manager/switch_controller[0m
+[robot_state_helper-3] [INFO] [1796748098.738458834] [UR_Client_Library:]: Starting primary client pipeline
+[robot_state_publisher-6] [INFO] [1796748098.739117334] [robot_state_publisher]: Robot initialized
+[ros2_control_node-1] [INFO] [1796748098.740274195] [controller_manager]: Using Steady (Monotonic) clock for triggering controller manager cycles.
+[ros2_control_node-1] [INFO] [1796748098.741758417] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[ros2_control_node-1] [INFO] [1796748098.741799934] [controller_manager]: update rate is 500 Hz
+[ros2_control_node-1] [INFO] [1796748098.741802629] [controller_manager]: Overruns handling is : enabled
+[ros2_control_node-1] [INFO] [1796748098.741804944] [controller_manager]: Spawning controller_manager RT thread with scheduler priority: 50
+[ros2_control_node-1] [WARN] [1796748098.741854586] [controller_manager]: Could not enable FIFO RT scheduling policy: with error number <1>(Operation not permitted). See [https://control.ros.org/master/doc/ros2_control/controller_manager/doc/userdoc.html] for details on how to enable realtime scheduling.
+[ros2_control_node-1] [INFO] [1796748098.742947778] [controller_manager]: Received robot description from topic.
+[ros2_control_node-1] [INFO] [1796748098.742968026] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[ros2_control_node-1] text not specified in the tf_prefix tag
+[ros2_control_node-1] [INFO] [1796748098.744544640] [controller_manager]: Loading hardware 'ur20' 
+[ros2_control_node-1] [INFO] [1796748098.747145497] [controller_manager]: Loaded hardware 'ur20' from plugin 'ur_robot_driver/URPositionHardwareInterface'
+[ros2_control_node-1] [INFO] [1796748098.747206031] [controller_manager]: Initialize hardware 'ur20' 
+[ros2_control_node-1] [INFO] [1796748098.748830995] [controller_manager]: Successful initialization of hardware 'ur20'
+[ros2_control_node-1] [INFO] [1796748098.749359652] [controller_manager]: Activating component 'ur20'.
+[ros2_control_node-1] [INFO] [1796748098.749368188] [resource_manager]: 'configure' hardware 'ur20' 
+[ros2_control_node-1] [INFO] [1796748098.749372777] [URPositionHardwareInterface]: Starting ...please wait...
+[ros2_control_node-1] [INFO] [1796748098.749382745] [URPositionHardwareInterface]: Initializing driver...
+[ros2_control_node-1] [INFO] [1796748098.750754557] [UR_Client_Library:]: Robot did not accept RTDE protocol version '3'. Trying lower protocol version
+[ros2_control_node-1] [INFO] [1796748098.752779409] [UR_Client_Library:]: Negotiated RTDE protocol version to 2.
+[ros2_control_node-1] [INFO] [1796748098.754837903] [UR_Client_Library:]: Received URControl version 5.26.1.0
+[ros2_control_node-1] [INFO] [1796748098.754844957] [UR_Client_Library:]: Setting up RTDE communication with frequency 500.000000
+[dashboard_client-2] [0m[INFO] [1796748098.786022212] [dashboard_client]: Robot has version 5.26.1.0[0m
+[dashboard_client-2] [0m[INFO] [1796748098.837425861] [dashboard_client]: Connecting to Dashboard Server at 192.168.57.101 with policy G5[0m
+[dashboard_client-2] [0m[INFO] [1796748098.837444716] [UR_Client_Library:]: DashboardClient created for host 192.168.57.101[0m
+[dashboard_client-2] [0m[INFO] [1796748098.837660059] [UR_Client_Library:]: Connected: Universal Robots Dashboard Server
+[dashboard_client-2] [0m
+[dashboard_client-2] [0m[INFO] [1796748098.839194354] [dashboard_client]: Successfully connected to Dashboard Server at 192.168.57.101.[0m
+[spawner-9] [INFO] [1796748098.913399887] [spawner_joint_trajectory_controller]: waiting for service /controller_manager/list_controllers to become available...
+[ros2_control_node-1] [INFO] [1796748100.811543372] [UR_Client_Library:]: Starting primary client pipeline
+[ros2_control_node-1] [INFO] [1796748100.873308071] [URPositionHardwareInterface]: Calibration checksum: 'calib_4890363623803256388'.
+[ros2_control_node-1] [INFO] [1796748100.873338498] [URPositionHardwareInterface]: Calibration checked successfully.
+[ros2_control_node-1] [INFO] [1796748100.873376749] [URPositionHardwareInterface]: System successfully started!
+[ros2_control_node-1] [INFO] [1796748100.873389213] [resource_manager]: Successful 'configure' of hardware 'ur20'
+[ros2_control_node-1] [INFO] [1796748100.873422234] [resource_manager]: 'activate' hardware 'ur20' 
+[ros2_control_node-1] [INFO] [1796748100.873426953] [URPositionHardwareInterface]: Activating HW interface
+[ros2_control_node-1] [INFO] [1796748100.873430610] [resource_manager]: Successful 'activate' of hardware 'ur20'
+[ros2_control_node-1] [INFO] [1796748100.873487717] [controller_manager]: Registering statistics for : ur20
+[ros2_control_node-1] [INFO] [1796748100.873540816] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[ros2_control_node-1] [WARN] [1796748100.874218832] [UR_Client_Library:]: Your system/user seems not to be setup for FIFO scheduling. We recommend using a lowlatency kernel with FIFO scheduling. See https://docs.universal-robots.com/Universal_Robots_ROS_Documentation/doc/ur_client_library/doc/real_time.html for details.
+[controller_stopper_node-4] [0m[INFO] [1796748100.874447579] [Controller stopper]: Service available[0m
+[controller_stopper_node-4] [0m[INFO] [1796748100.874468789] [Controller stopper]: Waiting for list controllers service to come up on controller_manager/list_controllers[0m
+[controller_stopper_node-4] [0m[INFO] [1796748100.874486893] [Controller stopper]: Service available[0m
+[ros2_control_node-1] [INFO] [1796748100.889183940] [UR_Client_Library:]: Robot connected to reverse interface. Ready to receive control commands.
+[spawner-9] [INFO] [1796748100.920830252] [spawner_joint_trajectory_controller]: Setting controller param "params_file" to "['/tmp/launch_params_2gx8tber', '/tmp/launch_params_wt88nmed']" for joint_trajectory_controller
+[ros2_control_node-1] [INFO] [1796748100.929372134] [controller_manager]: Loading controller : 'joint_trajectory_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[ros2_control_node-1] [INFO] [1796748100.929402471] [controller_manager]: Loading controller 'joint_trajectory_controller'
+[ros2_control_node-1] [INFO] [1796748100.931189819] [controller_manager]: Controller 'joint_trajectory_controller' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_2gx8tber --params-file /tmp/launch_params_wt88nmed 
+[spawner-9] [INFO] [1796748100.937375852] [spawner_joint_trajectory_controller]: Loaded joint_trajectory_controller
+[ros2_control_node-1] [INFO] [1796748100.937786438] [controller_manager]: Configuring controller: 'joint_trajectory_controller'
+[ros2_control_node-1] [INFO] [1796748100.937947299] [joint_trajectory_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[ros2_control_node-1] [INFO] [1796748100.937962898] [joint_trajectory_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[ros2_control_node-1] [INFO] [1796748100.937978237] [joint_trajectory_controller]: Using 'splines' interpolation method.
+[ros2_control_node-1] [INFO] [1796748100.939940291] [joint_trajectory_controller]: Action status changes will be monitored at 20.00 Hz.
+[ros2_control_node-1] [INFO] [1796748100.941292246] [joint_trajectory_controller]: Setting initial scaling factor to 1.000000
+[ros2_control_node-1] [INFO] [1796748100.941305841] [joint_trajectory_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[spawner-9] [INFO] [1796748100.949369701] [spawner_joint_trajectory_controller]: Setting controller param "params_file" to "['/tmp/launch_params_2gx8tber', '/tmp/launch_params_wt88nmed']" for forward_velocity_controller
+[ros2_control_node-1] [INFO] [1796748100.958200312] [controller_manager]: Loading controller : 'forward_velocity_controller' of type 'velocity_controllers/JointGroupVelocityController'
+[ros2_control_node-1] [INFO] [1796748100.958213317] [controller_manager]: Loading controller 'forward_velocity_controller'
+[ros2_control_node-1] [INFO] [1796748100.958850266] [controller_manager]: Controller 'forward_velocity_controller' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_2gx8tber --params-file /tmp/launch_params_wt88nmed 
+[spawner-9] [INFO] [1796748100.962629053] [spawner_joint_trajectory_controller]: Loaded forward_velocity_controller
+[ros2_control_node-1] [INFO] [1796748100.962733138] [controller_manager]: Configuring controller: 'forward_velocity_controller'
+[ros2_control_node-1] [INFO] [1796748100.962923103] [forward_velocity_controller]: configure successful
+[spawner-9] [INFO] [1796748100.969163226] [spawner_joint_trajectory_controller]: Setting controller param "params_file" to "['/tmp/launch_params_2gx8tber', '/tmp/launch_params_wt88nmed']" for forward_position_controller
+[ros2_control_node-1] [INFO] [1796748100.977429604] [controller_manager]: Loading controller : 'forward_position_controller' of type 'position_controllers/JointGroupPositionController'
+[ros2_control_node-1] [INFO] [1796748100.977460542] [controller_manager]: Loading controller 'forward_position_controller'
+[ros2_control_node-1] [INFO] [1796748100.978055373] [controller_manager]: Controller 'forward_position_controller' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_2gx8tber --params-file /tmp/launch_params_wt88nmed 
+[spawner-9] [INFO] [1796748100.980647855] [spawner_joint_trajectory_controller]: Loaded forward_position_controller
+[ros2_control_node-1] [INFO] [1796748100.980742662] [controller_manager]: Configuring controller: 'forward_position_controller'
+[ros2_control_node-1] [INFO] [1796748100.980893153] [forward_position_controller]: configure successful
+[spawner-9] [INFO] [1796748100.987026727] [spawner_joint_trajectory_controller]: Setting controller param "params_file" to "['/tmp/launch_params_2gx8tber', '/tmp/launch_params_wt88nmed']" for forward_effort_controller
+[ros2_control_node-1] [INFO] [1796748100.995438908] [controller_manager]: Loading controller : 'forward_effort_controller' of type 'effort_controllers/JointGroupEffortController'
+[ros2_control_node-1] [INFO] [1796748100.995456300] [controller_manager]: Loading controller 'forward_effort_controller'
+[ros2_control_node-1] [INFO] [1796748100.995868650] [controller_manager]: Controller 'forward_effort_controller' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_2gx8tber --params-file /tmp/launch_params_wt88nmed 
+[spawner-9] [INFO] [1796748100.998747617] [spawner_joint_trajectory_controller]: Loaded forward_effort_controller
+[ros2_control_node-1] [INFO] [1796748100.998848976] [controller_manager]: Configuring controller: 'forward_effort_controller'
+[ros2_control_node-1] [INFO] [1796748100.998990380] [forward_effort_controller]: configure successful
+[spawner-9] [INFO] [1796748101.005163950] [spawner_joint_trajectory_controller]: Setting controller param "params_file" to "['/tmp/launch_params_2gx8tber', '/tmp/launch_params_wt88nmed']" for force_mode_controller
+[ros2_control_node-1] [INFO] [1796748101.013419077] [controller_manager]: Loading controller : 'force_mode_controller' of type 'ur_controllers/ForceModeController'
+[ros2_control_node-1] [INFO] [1796748101.013428544] [controller_manager]: Loading controller 'force_mode_controller'
+[ros2_control_node-1] [INFO] [1796748101.015524048] [controller_manager]: Controller 'force_mode_controller' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_2gx8tber --params-file /tmp/launch_params_wt88nmed 
+[spawner-9] [INFO] [1796748101.018651709] [spawner_joint_trajectory_controller]: Loaded force_mode_controller
+[ros2_control_node-1] [INFO] [1796748101.018853306] [controller_manager]: Configuring controller: 'force_mode_controller'
+[spawner-9] [INFO] [1796748101.029200469] [spawner_joint_trajectory_controller]: Setting controller param "params_file" to "['/tmp/launch_params_2gx8tber', '/tmp/launch_params_wt88nmed']" for passthrough_trajectory_controller
+[ros2_control_node-1] [INFO] [1796748101.037374114] [controller_manager]: Loading controller : 'passthrough_trajectory_controller' of type 'ur_controllers/PassthroughTrajectoryController'
+[ros2_control_node-1] [INFO] [1796748101.037418577] [controller_manager]: Loading controller 'passthrough_trajectory_controller'
+[ros2_control_node-1] [INFO] [1796748101.037565662] [controller_manager]: Controller 'passthrough_trajectory_controller' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_2gx8tber --params-file /tmp/launch_params_wt88nmed 
+[spawner-9] [INFO] [1796748101.040705325] [spawner_joint_trajectory_controller]: Loaded passthrough_trajectory_controller
+[ros2_control_node-1] [INFO] [1796748101.040782700] [controller_manager]: Configuring controller: 'passthrough_trajectory_controller'
+[spawner-9] [INFO] [1796748101.048144358] [spawner_joint_trajectory_controller]: Setting controller param "params_file" to "['/tmp/launch_params_2gx8tber', '/tmp/launch_params_wt88nmed']" for freedrive_mode_controller
+[ros2_control_node-1] [INFO] [1796748101.056851099] [controller_manager]: Loading controller : 'freedrive_mode_controller' of type 'ur_controllers/FreedriveModeController'
+[ros2_control_node-1] [INFO] [1796748101.056867660] [controller_manager]: Loading controller 'freedrive_mode_controller'
+[ros2_control_node-1] [INFO] [1796748101.056979368] [controller_manager]: Controller 'freedrive_mode_controller' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_2gx8tber --params-file /tmp/launch_params_wt88nmed 
+[spawner-9] [INFO] [1796748101.060727839] [spawner_joint_trajectory_controller]: Loaded freedrive_mode_controller
+[ros2_control_node-1] [INFO] [1796748101.060918946] [controller_manager]: Configuring controller: 'freedrive_mode_controller'
+[spawner-9] [INFO] [1796748101.067318527] [spawner_joint_trajectory_controller]: Setting controller param "params_file" to "['/tmp/launch_params_2gx8tber', '/tmp/launch_params_wt88nmed']" for tool_contact_controller
+[ros2_control_node-1] [INFO] [1796748101.075539600] [controller_manager]: Loading controller : 'tool_contact_controller' of type 'ur_controllers/ToolContactController'
+[ros2_control_node-1] [INFO] [1796748101.075555640] [controller_manager]: Loading controller 'tool_contact_controller'
+[ros2_control_node-1] [INFO] [1796748101.075739303] [controller_manager]: Controller 'tool_contact_controller' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_2gx8tber --params-file /tmp/launch_params_wt88nmed 
+[spawner-9] [INFO] [1796748101.080610681] [spawner_joint_trajectory_controller]: Loaded tool_contact_controller
+[ros2_control_node-1] [INFO] [1796748101.080708975] [controller_manager]: Configuring controller: 'tool_contact_controller'
+[spawner-9] [INFO] [1796748101.087313679] [spawner_joint_trajectory_controller]: Setting controller param "params_file" to "['/tmp/launch_params_2gx8tber', '/tmp/launch_params_wt88nmed']" for twist_controller
+[ros2_control_node-1] [INFO] [1796748101.095380304] [controller_manager]: Loading controller : 'twist_controller' of type 'ur_controllers/TwistController'
+[ros2_control_node-1] [INFO] [1796748101.095394431] [controller_manager]: Loading controller 'twist_controller'
+[ros2_control_node-1] [INFO] [1796748101.095525085] [controller_manager]: Controller 'twist_controller' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_2gx8tber --params-file /tmp/launch_params_wt88nmed 
+[spawner-9] [INFO] [1796748101.098500521] [spawner_joint_trajectory_controller]: Loaded twist_controller
+[ros2_control_node-1] [INFO] [1796748101.098588175] [controller_manager]: Configuring controller: 'twist_controller'
+[INFO] [spawner-9]: process has finished cleanly [pid 27]
+[spawner-8] [INFO] [1796748101.680797976] [spawner_joint_state_broadcaster]: Setting controller param "params_file" to "['/tmp/launch_params_v0_z_119']" for joint_state_broadcaster
+[ros2_control_node-1] [INFO] [1796748101.681412173] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[ros2_control_node-1] [INFO] [1796748101.681446277] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[ros2_control_node-1] [INFO] [1796748101.682340076] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_v0_z_119 
+[spawner-8] [INFO] [1796748101.686956848] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[ros2_control_node-1] [INFO] [1796748101.687421506] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[ros2_control_node-1] [INFO] [1796748101.687469115] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[ros2_control_node-1] [INFO] [1796748101.690578602] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[ros2_control_node-1] [INFO] [1796748101.692197365] [controller_manager]: Successfully switched controllers!
+[spawner-8] [INFO] [1796748101.694670814] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[spawner-8] [INFO] [1796748101.699737988] [spawner_joint_state_broadcaster]: Setting controller param "params_file" to "['/tmp/launch_params_v0_z_119', '/tmp/launch_params_w_qxwee0']" for io_and_status_controller
+[ros2_control_node-1] [INFO] [1796748101.708149467] [controller_manager]: Loading controller : 'io_and_status_controller' of type 'ur_controllers/GPIOController'
+[ros2_control_node-1] [INFO] [1796748101.708177780] [controller_manager]: Loading controller 'io_and_status_controller'
+[ros2_control_node-1] [INFO] [1796748101.708442043] [controller_manager]: Controller 'io_and_status_controller' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_v0_z_119 --params-file /tmp/launch_params_w_qxwee0 
+[spawner-8] [INFO] [1796748101.712803879] [spawner_joint_state_broadcaster]: Loaded io_and_status_controller
+[ros2_control_node-1] [INFO] [1796748101.712926498] [controller_manager]: Configuring controller: 'io_and_status_controller'
+[ros2_control_node-1] [INFO] [1796748101.716513277] [controller_manager]: Activating controllers: [ io_and_status_controller ]
+[ros2_control_node-1] [INFO] [1796748101.718161014] [controller_manager]: Successfully switched controllers!
+[spawner-8] [INFO] [1796748101.720617401] [spawner_joint_state_broadcaster]: Configured and activated io_and_status_controller
+[spawner-8] [INFO] [1796748101.725531739] [spawner_joint_state_broadcaster]: Setting controller param "params_file" to "['/tmp/launch_params_v0_z_119', '/tmp/launch_params_w_qxwee0']" for speed_scaling_state_broadcaster
+[ros2_control_node-1] [INFO] [1796748101.734474190] [controller_manager]: Loading controller : 'speed_scaling_state_broadcaster' of type 'ur_controllers/SpeedScalingStateBroadcaster'
+[ros2_control_node-1] [INFO] [1796748101.734489218] [controller_manager]: Loading controller 'speed_scaling_state_broadcaster'
+[ros2_control_node-1] [INFO] [1796748101.734623398] [controller_manager]: Controller 'speed_scaling_state_broadcaster' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_v0_z_119 --params-file /tmp/launch_params_w_qxwee0 
+[ros2_control_node-1] [INFO] [1796748101.736486858] [speed_scaling_state_broadcaster]: Loading UR SpeedScalingStateBroadcaster with tf_prefix: 
+[spawner-8] [INFO] [1796748101.738672630] [spawner_joint_state_broadcaster]: Loaded speed_scaling_state_broadcaster
+[ros2_control_node-1] [INFO] [1796748101.738782646] [controller_manager]: Configuring controller: 'speed_scaling_state_broadcaster'
+[ros2_control_node-1] [INFO] [1796748101.738817611] [speed_scaling_state_broadcaster]: Publisher rate set to : 100.0 Hz
+[ros2_control_node-1] [INFO] [1796748101.740427608] [controller_manager]: Activating controllers: [ speed_scaling_state_broadcaster ]
+[ros2_control_node-1] [INFO] [1796748101.742104329] [controller_manager]: Successfully switched controllers!
+[robot_state_helper-3] [INFO] [1796748101.744321440] [ur_robot_state_helper]: The robot is currently in mode RUNNING.
+[robot_state_helper-3] [INFO] [1796748101.744365542] [ur_robot_state_helper]: The robot is currently in safety mode NORMAL.
+[spawner-8] [INFO] [1796748101.744638061] [spawner_joint_state_broadcaster]: Configured and activated speed_scaling_state_broadcaster
+[spawner-8] [INFO] [1796748101.749749227] [spawner_joint_state_broadcaster]: Setting controller param "params_file" to "['/tmp/launch_params_v0_z_119', '/tmp/launch_params_w_qxwee0']" for force_torque_sensor_broadcaster
+[ros2_control_node-1] [INFO] [1796748101.758090434] [controller_manager]: Loading controller : 'force_torque_sensor_broadcaster' of type 'force_torque_sensor_broadcaster/ForceTorqueSensorBroadcaster'
+[ros2_control_node-1] [INFO] [1796748101.758104020] [controller_manager]: Loading controller 'force_torque_sensor_broadcaster'
+[ros2_control_node-1] [INFO] [1796748101.758663494] [controller_manager]: Controller 'force_torque_sensor_broadcaster' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_v0_z_119 --params-file /tmp/launch_params_w_qxwee0 
+[spawner-8] [INFO] [1796748101.762635142] [spawner_joint_state_broadcaster]: Loaded force_torque_sensor_broadcaster
+[ros2_control_node-1] [INFO] [1796748101.762749085] [controller_manager]: Configuring controller: 'force_torque_sensor_broadcaster'
+[ros2_control_node-1] [INFO] [1796748101.763625191] [force_torque_sensor_broadcaster]: configure successful
+[ros2_control_node-1] [INFO] [1796748101.764435254] [controller_manager]: Activating controllers: [ force_torque_sensor_broadcaster ]
+[ros2_control_node-1] [INFO] [1796748101.766114309] [controller_manager]: Successfully switched controllers!
+[spawner-8] [INFO] [1796748101.768774718] [spawner_joint_state_broadcaster]: Configured and activated force_torque_sensor_broadcaster
+[spawner-8] [INFO] [1796748101.773944132] [spawner_joint_state_broadcaster]: Setting controller param "params_file" to "['/tmp/launch_params_v0_z_119', '/tmp/launch_params_w_qxwee0']" for tcp_pose_broadcaster
+[ros2_control_node-1] [INFO] [1796748101.782010607] [controller_manager]: Loading controller : 'tcp_pose_broadcaster' of type 'pose_broadcaster/PoseBroadcaster'
+[ros2_control_node-1] [INFO] [1796748101.782034251] [controller_manager]: Loading controller 'tcp_pose_broadcaster'
+[ros2_control_node-1] [INFO] [1796748101.782618281] [controller_manager]: Controller 'tcp_pose_broadcaster' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_v0_z_119 --params-file /tmp/launch_params_w_qxwee0 
+[spawner-8] [INFO] [1796748101.786863680] [spawner_joint_state_broadcaster]: Loaded tcp_pose_broadcaster
+[ros2_control_node-1] [INFO] [1796748101.787028778] [controller_manager]: Configuring controller: 'tcp_pose_broadcaster'
+[ros2_control_node-1] [INFO] [1796748101.788330319] [controller_manager]: Activating controllers: [ tcp_pose_broadcaster ]
+[ros2_control_node-1] [INFO] [1796748101.790125141] [controller_manager]: Successfully switched controllers!
+[spawner-8] [INFO] [1796748101.792587950] [spawner_joint_state_broadcaster]: Configured and activated tcp_pose_broadcaster
+[spawner-8] [INFO] [1796748101.797824099] [spawner_joint_state_broadcaster]: Setting controller param "params_file" to "['/tmp/launch_params_v0_z_119', '/tmp/launch_params_w_qxwee0']" for ur_configuration_controller
+[ros2_control_node-1] [INFO] [1796748101.806537222] [controller_manager]: Loading controller : 'ur_configuration_controller' of type 'ur_controllers/URConfigurationController'
+[ros2_control_node-1] [INFO] [1796748101.806554814] [controller_manager]: Loading controller 'ur_configuration_controller'
+[ros2_control_node-1] [INFO] [1796748101.806692291] [controller_manager]: Controller 'ur_configuration_controller' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_v0_z_119 --params-file /tmp/launch_params_w_qxwee0 
+[spawner-8] [INFO] [1796748101.810594088] [spawner_joint_state_broadcaster]: Loaded ur_configuration_controller
+[ros2_control_node-1] [INFO] [1796748101.810711577] [controller_manager]: Configuring controller: 'ur_configuration_controller'
+[ros2_control_node-1] [INFO] [1796748101.812546284] [controller_manager]: Activating controllers: [ ur_configuration_controller ]
+[ros2_control_node-1] [INFO] [1796748101.814113451] [controller_manager]: Successfully switched controllers!
+[spawner-8] [INFO] [1796748101.816582031] [spawner_joint_state_broadcaster]: Configured and activated ur_configuration_controller
+[spawner-8] [INFO] [1796748101.821633996] [spawner_joint_state_broadcaster]: Setting controller param "params_file" to "['/tmp/launch_params_v0_z_119', '/tmp/launch_params_w_qxwee0']" for gravity_update_controller
+[ros2_control_node-1] [INFO] [1796748101.830330537] [controller_manager]: Loading controller : 'gravity_update_controller' of type 'ur_controllers/GravityUpdateController'
+[ros2_control_node-1] [INFO] [1796748101.830342419] [controller_manager]: Loading controller 'gravity_update_controller'
+[ros2_control_node-1] [INFO] [1796748101.830455029] [controller_manager]: Controller 'gravity_update_controller' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_v0_z_119 --params-file /tmp/launch_params_w_qxwee0 
+[spawner-8] [INFO] [1796748101.834762554] [spawner_joint_state_broadcaster]: Loaded gravity_update_controller
+[ros2_control_node-1] [INFO] [1796748101.834915019] [controller_manager]: Configuring controller: 'gravity_update_controller'
+[ros2_control_node-1] [INFO] [1796748101.836392348] [controller_manager]: Activating controllers: [ gravity_update_controller ]
+[ros2_control_node-1] [INFO] [1796748101.838114774] [controller_manager]: Successfully switched controllers!
+[spawner-8] [INFO] [1796748101.840557226] [spawner_joint_state_broadcaster]: Configured and activated gravity_update_controller
+[spawner-8] [INFO] [1796748101.845657311] [spawner_joint_state_broadcaster]: Setting controller param "params_file" to "['/tmp/launch_params_v0_z_119', '/tmp/launch_params_w_qxwee0']" for friction_model_controller
+[ros2_control_node-1] [INFO] [1796748101.854172533] [controller_manager]: Loading controller : 'friction_model_controller' of type 'ur_controllers/FrictionModelController'
+[ros2_control_node-1] [INFO] [1796748101.854192921] [controller_manager]: Loading controller 'friction_model_controller'
+[ros2_control_node-1] [INFO] [1796748101.854390691] [controller_manager]: Controller 'friction_model_controller' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_v0_z_119 --params-file /tmp/launch_params_w_qxwee0 
+[spawner-8] [INFO] [1796748101.858711370] [spawner_joint_state_broadcaster]: Loaded friction_model_controller
+[ros2_control_node-1] [INFO] [1796748101.858833508] [controller_manager]: Configuring controller: 'friction_model_controller'
+[ros2_control_node-1] [INFO] [1796748101.860399513] [controller_manager]: Activating controllers: [ friction_model_controller ]
+[ros2_control_node-1] [INFO] [1796748101.862127309] [controller_manager]: Successfully switched controllers!
+[spawner-8] [INFO] [1796748101.864589828] [spawner_joint_state_broadcaster]: Configured and activated friction_model_controller
+[spawner-8] [INFO] [1796748101.869836787] [spawner_joint_state_broadcaster]: Setting controller param "params_file" to "['/tmp/launch_params_v0_z_119', '/tmp/launch_params_w_qxwee0']" for scaled_joint_trajectory_controller
+[ros2_control_node-1] [INFO] [1796748101.878063802] [controller_manager]: Loading controller : 'scaled_joint_trajectory_controller' of type 'ur_controllers/ScaledJointTrajectoryController'
+[ros2_control_node-1] [INFO] [1796748101.878082457] [controller_manager]: Loading controller 'scaled_joint_trajectory_controller'
+[ros2_control_node-1] [INFO] [1796748101.878237055] [controller_manager]: Controller 'scaled_joint_trajectory_controller' node arguments: --ros-args --params-file /opt/ros/jazzy/share/ur_robot_driver/config/ur20_update_rate.yaml --params-file /tmp/launch_params_xtagov9s --params-file /tmp/launch_params_9enrfz2b --params-file /tmp/launch_params_v0_z_119 --params-file /tmp/launch_params_w_qxwee0 
+[ros2_control_node-1] [INFO] [1796748101.880405064] [scaled_joint_trajectory_controller]: Using scaling state from the hardware from interface speed_scaling/speed_scaling_factor.
+[spawner-8] [INFO] [1796748101.884634333] [spawner_joint_state_broadcaster]: Loaded scaled_joint_trajectory_controller
+[ros2_control_node-1] [INFO] [1796748101.884803388] [controller_manager]: Configuring controller: 'scaled_joint_trajectory_controller'
+[ros2_control_node-1] [INFO] [1796748101.884919816] [scaled_joint_trajectory_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[ros2_control_node-1] [INFO] [1796748101.884929033] [scaled_joint_trajectory_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[ros2_control_node-1] [INFO] [1796748101.884935215] [scaled_joint_trajectory_controller]: Using 'splines' interpolation method.
+[ros2_control_node-1] [INFO] [1796748101.885486113] [scaled_joint_trajectory_controller]: Action status changes will be monitored at 20.00 Hz.
+[ros2_control_node-1] [INFO] [1796748101.886296447] [scaled_joint_trajectory_controller]: Setting initial scaling factor to 1.000000
+[ros2_control_node-1] [INFO] [1796748101.886305353] [scaled_joint_trajectory_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[ros2_control_node-1] [INFO] [1796748101.888669599] [controller_manager]: Activating controllers: [ scaled_joint_trajectory_controller ]
+[ros2_control_node-1] [INFO] [1796748101.890201069] [scaled_joint_trajectory_controller]: action_execution_timeout is disabled (set to 0.0)
+[ros2_control_node-1] [INFO] [1796748101.890264417] [controller_manager]: Successfully switched controllers!
+[spawner-8] [INFO] [1796748101.892764696] [spawner_joint_state_broadcaster]: Configured and activated scaled_joint_trajectory_controller
+[INFO] [spawner-8]: process has finished cleanly [pid 26]
+[ros2_control_node-1] [INFO] [1796748106.123858603] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748106.123907525] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748121.124068048] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [WARN] [1796748122.683271862] [controller_manager]: Overrun detected! The controller manager missed its desired rate of 500 Hz. The loop took 3.262236 ms (missed cycles : 2).
+[ros2_control_node-1] [WARN] [1796748127.886276861] [controller_manager]: Overrun detected! The controller manager missed its desired rate of 500 Hz. The loop took 2.267304 ms (missed cycles : 2).
+[ros2_control_node-1] [INFO] [1796748135.079546295] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748135.079586610] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748136.176071270] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748137.804619970] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748137.804670945] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748138.582071547] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748140.256793519] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748140.256821170] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748141.034071782] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748142.734188199] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748142.734225959] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748143.510082578] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748145.156736150] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748145.156768180] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748145.934067422] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748147.594650288] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748147.594694160] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748148.692082938] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748150.364024638] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748150.364069271] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748151.140071260] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748152.777883862] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748152.777965184] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748153.556071694] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748155.248464346] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748155.248512807] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748156.026068969] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748157.657716647] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748157.657756001] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748158.434070654] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748160.103094474] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748160.103132044] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748161.200075501] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748162.840886001] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748162.840924172] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748163.618067824] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748165.303191712] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748165.303241395] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748166.078072177] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748167.770551461] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748167.770587599] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748168.548073039] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748170.170937744] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748170.170973150] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748170.948072228] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748172.568617262] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748172.568660903] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748173.888073354] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748175.516156365] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748175.516231124] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748176.450070334] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748178.097854618] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748178.097886558] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748179.030078591] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748180.658162995] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748180.658216414] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748181.592068007] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748183.227991480] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748183.228027678] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748184.162071289] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748185.778922083] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748185.778954594] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748187.354067831] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748189.030740726] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748189.030789237] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748190.144068892] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748191.842561688] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748191.842591032] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748192.956119612] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748194.605324209] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748194.605358433] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748195.718069606] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748197.368246399] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748197.368285031] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748198.482070431] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748200.110877684] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748200.110904504] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748201.850077643] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748203.522033619] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748203.522065979] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748204.752076757] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748206.406974666] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748206.407002969] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748207.636122732] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748209.257105914] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748209.257134387] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748210.486070377] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748212.141111474] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748212.141149635] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748213.370072471] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748215.015063589] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748215.015093234] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748216.754067571] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748216.773952808] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748216.773990138] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748217.586070506] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748219.244622459] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748219.244672132] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748220.374078024] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748222.012587567] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748222.012616481] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748223.000069768] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748224.696207986] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748224.696246067] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748225.526084149] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748227.172178236] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748227.172208432] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748228.148074820] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748229.844284903] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748229.844318305] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748230.940084613] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748232.574328810] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748232.574361501] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748234.628068179] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748236.305788481] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748236.305837983] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748239.434068699] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748241.099354407] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748241.099392489] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748243.188073754] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748244.830722337] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748244.830752874] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748247.362070358] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748249.015055555] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748249.015089429] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748250.846070173] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748252.471565211] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748252.471596108] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748255.150074795] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748256.765008789] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748256.765040488] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748258.504074787] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748285.137071967] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748285.137122682] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748292.730075469] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748294.368900280] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748294.368929515] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748303.308121492] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748304.932991753] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748304.933027109] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748320.932072769] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748322.568969339] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748322.569019012] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748330.882068381] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748332.560200562] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748332.560235577] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748350.362069640] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748352.037551441] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748352.037610101] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748387.582078067] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748389.222226962] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748389.222277957] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748403.438070857] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748405.091727488] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748405.091777471] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748418.866068781] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748420.550968190] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748420.550998657] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748426.668072222] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748428.320193125] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748428.320262855] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748441.920073242] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748443.525734839] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748443.525793379] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748460.162077008] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748461.864137756] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748461.864186918] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748477.398072133] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748479.041450840] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748479.041483701] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748485.190067563] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748486.807809552] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748486.807843645] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748506.136069084] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748506.174097144] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748506.174138561] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748529.232069274] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748530.887043566] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748530.887078501] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748542.144069725] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748543.815839223] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748543.815882103] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748553.302069356] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748554.951828168] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748554.951854748] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748560.146082624] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748561.784244868] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748561.784279283] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748572.414071766] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748574.045265476] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748574.045300351] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748580.806075166] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748582.493877637] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748582.493916179] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748594.928071055] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748596.549675437] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748596.549728756] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748609.278073649] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748610.916518772] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748610.916566882] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748624.376082750] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748626.058251700] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748626.058288468] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748639.500082550] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748641.186767053] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748641.186845489] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748653.678067381] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748655.345588786] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748655.345639250] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748674.042070596] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748675.699793511] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748675.699822185] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748686.634135469] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748688.273812362] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748688.273843229] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748709.798070471] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748711.439133673] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748711.439178036] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748724.622070023] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748726.248521807] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748726.248554859] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748733.374084054] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748735.054900348] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748735.054932728] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748757.046068218] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748757.071404505] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748757.071445892] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748776.832069731] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748778.506770744] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748778.506818493] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748803.158073523] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748804.847004661] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748804.847056648] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748818.746071717] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748820.370027951] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748820.370082563] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748833.510067739] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748835.132033154] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748835.132082466] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748850.792071538] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748852.470179634] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748852.470242721] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748866.330073652] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748868.048283960] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748868.048332611] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748880.638069266] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748882.295080241] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748882.295108945] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748894.440072780] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748896.071770652] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748896.071809534] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748915.690072325] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748917.339641562] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748917.339702907] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748932.758070115] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748934.422566340] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748934.422649225] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748948.836071800] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748948.888816173] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748948.888848263] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748973.210071389] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748974.855876908] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748974.855930298] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796748981.038075929] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796748982.708426717] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796748982.708461552] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796749017.230068906] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796749018.899023487] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796749018.899063842] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796749045.088076435] [scaled_joint_trajectory_controller]: Goal reached, success!
+[ros2_control_node-1] [INFO] [1796749046.715773685] [scaled_joint_trajectory_controller]: Received new action goal
+[ros2_control_node-1] [INFO] [1796749046.715831864] [scaled_joint_trajectory_controller]: Accepted new action goal
+[ros2_control_node-1] [INFO] [1796749066.926067659] [scaled_joint_trajectory_controller]: Goal reached, success!

@@ -1,0 +1,69 @@
+URControl 99.4.47 [] G5 (11-08-2026, 10:33:46)
+2026-12-08_17:41:04:10221 00:00:00:000 INFO    - Marketing Ver = 5.26.1
+2026-12-08_17:41:04:10228 00:00:00:000 INFO    - parseOpts(): The following ports will be used: Primary - 30001, Secondary - 30002, Interpreter - 30020, Matlab - 30003, RTDE - 30004, Primary_read_only - 30011, Secondary_read_only - 30012, Matlab_read_only - 30013.
+2026-12-08_17:41:04:10228 00:00:00:000 INFO    - ConfigurationManager::loadConfiguration: Loading urcontrol.conf from: /ursim/.urcontrol/urcontrol.conf.
+2026-12-08_17:41:04:10228 00:00:00:000 WARNING - Configuration property "resistance" not found in section "Energy Eater"; setting to default value: "0"
+2026-12-08_17:41:04:10228 00:00:00:000 WARNING - readLastSeenJointPositions: Error: Cannot open configuration file '/ursim/.urcontrol/.last_seen_joint_positions.conf'. The file is corrupt or missing..
+
+2026-12-08_17:41:04:10228 00:00:00:000 INFO    - URControl starts with HW cache: 
+CB_type: CB5
+TF_type: TF_V1
+
+2026-12-08_17:41:04:10228 00:00:00:000 INFO    - Applying default console logging configuration for Actin
+2026-12-08_17:41:04:10228 00:00:00:000 INFO    - [ACTIN][510][default] Actin logging configured
+2026-12-08_17:41:04:10228 00:00:00:000 INFO    - [ACTIN][510][default] EcShmSyncChannel::EcShmSyncChannel opened segment external_axes_bus_sync
+2026-12-08_17:41:04:10228 00:00:00:000 WARNING - RTDE - Simulated run detected, messages will attempt to catch up
+2026-12-08_17:41:04:10228 00:00:00:000 WARNING - PThread::_start: SCHED_FIFO - Failed to set scheduling parameters for WatchdogServiceThread
+2026-12-08_17:41:04:10229 00:00:00:000 INFO    - Runtime state initialized to PROGRAM_STATE_STOPPED
+2026-12-08_17:41:04:10229 00:00:00:000 INFO    - Loading calibration from '/ursim/.urcontrol/calibration.conf'
+2026-12-08_17:41:04:10229 00:00:00:000 WARNING - loadCalibration: Error: Cannot open configuration file '/ursim/.urcontrol/calibration.conf'. The file is corrupt or missing.
+2026-12-08_17:41:04:10229 00:00:00:000 INFO    - Safety Version 5:13
+2026-12-08_17:41:04:10229 00:00:00:002 INFO    - Safety Version 5:13
+2026-12-08_17:41:04:10229 00:00:00:002 INFO    - We are likely running on CB5
+2026-12-08_17:41:04:10229 00:00:00:002 INFO    - We are likely running with TF_V1
+2026-12-08_17:41:04:11034 00:00:00:004 WARNING - collectRTOutputData() - time stamp not changed: 0.004000
+2026-12-08_17:41:04:11035 00:00:00:004 INFO    - RTM: Target RobotMode changed from ROBOT_MODE_DISCONNECTED to ROBOT_MODE_POWER_OFF
+2026-12-08_17:41:04:11035 00:00:00:004 INFO    - New safety mode: SAFETY_MODE_NORMAL
+2026-12-08_17:41:06:93120 00:00:02:754 INFO    - TCPServer: Accepted connection on CLIENTTYPE_MATLAB_CLIENT interface
+2026-12-08_17:41:06:93123 00:00:02:754 INFO    - Socket "MATLABServerSocket"  server with address 192.168.57.101:30003 connected to 192.168.57.101:37346
+2026-12-08_17:41:07:93038 00:00:03:728 INFO    - TCPServer: Accepted connection on CLIENTTYPE_PRIMARY_CLIENT interface
+2026-12-08_17:41:07:93040 00:00:03:728 INFO    - Socket "PrimaryServerSocket"  server with address 192.168.57.101:30001 connected to 192.168.57.101:45588
+2026-12-08_17:41:07:93040 00:00:03:728 INFO    - TCPServer: Accepted connection on CLIENTTYPE_RTDE_CLIENT interface
+2026-12-08_17:41:07:93040 00:00:03:728 INFO    - Socket "RTDEServerSocket"  server with address 192.168.57.101:30004 connected to 192.168.57.101:33510
+2026-12-08_17:41:07:93040 00:00:03:728 INFO    - TCPServer: RTDE client connected
+2026-12-08_17:41:07:93040 00:00:03:730 INFO    - RTDE: Client connected with protocol version: 2
+2026-12-08_17:41:07:93845 00:00:03:732 INFO    - RTDE: Paused sending RT data
+2026-12-08_17:41:07:94651 00:00:03:740 INFO    - RTDE: Started sending RT data
+2026-12-08_17:41:20:01134 00:00:15:482 INFO    - RTM: Target RobotMode changed from ROBOT_MODE_POWER_OFF to ROBOT_MODE_IDLE
+2026-12-08_17:41:26:07973 00:00:21:386 INFO    - RTM: Target RobotMode changed from ROBOT_MODE_IDLE to ROBOT_MODE_RUNNING
+2026-12-08_17:41:38:73902 00:00:33:714 INFO    - TCPServer: Accepted connection on CLIENTTYPE_PRIMARY_CLIENT interface
+2026-12-08_17:41:38:73905 00:00:33:714 INFO    - Socket "PrimaryServerSocket"  server with address 192.168.57.101:30001 connected to 192.168.57.3:44528
+2026-12-08_17:41:38:73905 00:00:33:716 INFO    - TCPServer: Accepted connection on CLIENTTYPE_PRIMARY_CLIENT interface
+2026-12-08_17:41:38:73906 00:00:33:716 INFO    - Socket "PrimaryServerSocket"  server with address 192.168.57.101:30001 connected to 192.168.57.3:44542
+2026-12-08_17:41:38:73906 00:00:33:716 INFO    - TCPServer: Accepted connection on CLIENTTYPE_PRIMARY_CLIENT interface
+2026-12-08_17:41:38:73906 00:00:33:718 INFO    - Socket "PrimaryServerSocket"  server with address 192.168.57.101:30001 connected to 192.168.57.3:44554
+2026-12-08_17:41:38:75517 00:00:33:728 INFO    - TCPServer: Accepted connection on CLIENTTYPE_RTDE_CLIENT interface
+2026-12-08_17:41:38:75518 00:00:33:728 INFO    - Socket "RTDEServerSocket"  server with address 192.168.57.101:30004 connected to 192.168.57.3:59394
+2026-12-08_17:41:38:75518 00:00:33:728 INFO    - TCPServer: RTDE client connected
+2026-12-08_17:41:38:75518 00:00:33:728 ERROR   - RTDE: Client tried to connect with invalid protocol version 3.
+2026-12-08_17:41:38:75519 00:00:33:730 INFO    - RTDE: Client connected with protocol version: 2
+2026-12-08_17:41:38:76322 00:00:33:736 INFO    - RTDE: Started sending RT data
+2026-12-08_17:41:38:84377 00:00:33:814 WARNING - TCPReceiver closed (CLIENTTYPE_PRIMARY_CLIENT) :: Exception caught: ServerSocket: Socket::OperatorOverload >> failed. client with address 192.168.57.3:44528 connected to 192.168.57.101:30001
+2026-12-08_17:41:38:84379 00:00:33:814 WARNING - MultiTCPSender send: ServerSocket: Socket::sendall() failed. client with address 192.168.57.3:44528 connected to 192.168.57.101:30001
+2026-12-08_17:41:38:85990 00:00:33:828 INFO    - Socket "CLIENTTYPE_PRIMARY_CLIENT ClientSocket" client with address 192.168.57.3:44528 connected to 192.168.57.101:30001 disconnected by Socket::close()
+2026-12-08_17:41:38:85991 00:00:33:828 INFO    - Socket "CLIENTTYPE_PRIMARY_CLIENT ClientSocket" object was destroyed.
+2026-12-08_17:41:40:81703 00:00:35:736 INFO    - RTDE: Paused sending RT data
+2026-12-08_17:41:40:81705 00:00:35:736 INFO    - TCPServer: Accepted connection on CLIENTTYPE_PRIMARY_CLIENT interface
+2026-12-08_17:41:40:81705 00:00:35:736 INFO    - Socket "PrimaryServerSocket"  server with address 192.168.57.101:30001 connected to 192.168.57.3:58096
+2026-12-08_17:41:40:88153 00:00:35:796 INFO    - RTDE: Started sending RT data
+2026-12-08_17:41:40:88154 00:00:35:798 WARNING - RTDEOutputRecipe 1 detected that the time stamp was non-consecutive. Time stamp delta 0.062000, expected 0.002000. Sequence: 17876 -> 17907
+2026-12-08_17:41:40:88960 00:00:35:804 INFO    - Starting program: externalControl
+2026-12-08_17:41:40:88960 00:00:35:804 INFO    - Runtime state change: from PROGRAM_STATE_STOPPED to PROGRAM_STATE_RUNNING
+2026-12-08_17:41:40:88960 00:00:35:806 INFO    - SocketController::open New socket object trajectory_socket was created with owner: 0x273b6000
+2026-12-08_17:41:40:88960 00:00:35:808 INFO    - Socket "CustomSocket trajectory_socket"  client with address 192.168.57.101:35168 connected to 192.168.57.3:50003
+2026-12-08_17:41:40:88960 00:00:35:808 INFO    - SocketController::open New socket object script_command_socket was created with owner: 0x273b6000
+2026-12-08_17:41:40:88960 00:00:35:810 INFO    - Socket "CustomSocket script_command_socket"  client with address 192.168.57.101:42640 connected to 192.168.57.3:50004
+2026-12-08_17:41:40:88960 00:00:35:810 INFO    - SocketController::open New socket object reverse_socket was created with owner: 0x273b6000
+2026-12-08_17:41:40:89766 00:00:35:812 INFO    - Socket "CustomSocket reverse_socket"  client with address 192.168.57.101:48968 connected to 192.168.57.3:50001
+2026-12-08_17:41:40:89767 00:00:35:812 WARNING - Request to join non-existing thread
+2026-12-08_17:41:41:89608 00:00:36:786 WARNING - Request to join non-existing thread
