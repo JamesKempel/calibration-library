@@ -53,13 +53,18 @@ xArm7, Kinova Jaco, Unitree Z1, Reach Bravo7). It has not yet run against physic
 
 ## What using it looks like
 
-Illustrative only — this is the shape of the API, not a runnable snippet in this repo:
+Illustrative only — this is the shape of the API, not a runnable snippet in this repo. The real library is a
+[`uv`](https://docs.astral.sh/uv/) workspace (Python 3.10+, two packages: `graph_calibration` and `robot_hal`), so on
+your side it would just be `uv sync` against a `pyproject.toml` pointing at it:
 
 ```python
 from graph_calibration import AdjustGraph, BabbleSettings, Orchestrator, WorkspaceBox
 
 with Orchestrator("my_robot.urdf") as orchestrator:
     orchestrator.setup()                          # detects the driver type, checks tool0 against the controller
+
+    # WorkspaceBox is the min/max corners (x, y, z, in meters) of the region babble is allowed to move the arm
+    # within — here a 2m x 2m x 1.5m box in front of the robot's base.
     box = WorkspaceBox((-1.0, -1.0, 0.0), (1.0, 1.0, 1.5))
     orchestrator.babble(BabbleSettings(workspace=box, cell=(), clearance_m=0.05, velocity_fraction=0.1),
                         "runs/my_run", sensor_kwargs={"declared_topics": ["/camera/marker_pose"]})
