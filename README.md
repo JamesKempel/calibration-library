@@ -15,6 +15,10 @@ logs, the exact accepted model, the run's outcome file, and the videos.
 
 ## Demo
 
+*If a player below doesn't load, an aggressive ad/tracker blocker (Brave Shields' default settings are known to do
+this) may be blocking GitHub's own video-attachment domain — try disabling it for github.com, or grab the same clips
+directly from [`media/`](media/).*
+
 <table>
 <tr><td>
 
