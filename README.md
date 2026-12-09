@@ -18,12 +18,12 @@ logs, the exact accepted model, the run's outcome file, and the videos.
 <table>
 <tr><td>
 
-<video src="media/demo_ursim_babble.mp4" controls width="420"></video>
+<video src="https://github.com/user-attachments/assets/9cc45786-e25e-43a5-9531-bbd05002e6b0" controls width="420"></video>
 Babble exploring a UR20's workspace, driven through the real `ur_robot_driver` / `ros2_control` stack on URSim.
 
 </td><td>
 
-<video src="media/demo_meshcat_replay.mp4" controls width="420"></video>
+<video src="https://github.com/user-attachments/assets/4d68317c-f28b-4f2d-8db8-f6898fdef159" controls width="420"></video>
 3D replay of a pure-simulation run (no ROS), showing the same pipeline on a different seed.
 
 </td></tr>
